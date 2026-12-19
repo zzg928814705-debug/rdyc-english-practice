@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <title>研究生英语在线练习</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="siteHeader">
+    <div class="brandLockup">
+      <div class="brandMark">E</div>
+      <div><div class="brand">研究生英语练习</div><div class="brandSub">READING · LISTENING · PRACTICE</div></div>
+    </div>
+    <div id="saveState"><span class="saveDot"></span>答案已自动保存</div>
+  </header>
+  <main>
+    <aside>
+      <button class="mobileNavToggle" type="button" aria-expanded="false" onclick="toggleMobileNav()"><span id="mobileNavLabel">选择课程与单元</span><span class="chevron">⌄</span></button>
+      <button class="homeBtn" data-view="home"><span class="navIcon">⌂</span>学习首页</button>
+      <div id="nav"></div>
+    </aside>
+    <section id="app"></section>
+  </main>
+  <script src="data.js"></script>
+  <script src="listening.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
