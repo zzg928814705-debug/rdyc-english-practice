@@ -5,7 +5,7 @@ window.LISTENING_DATA = [
     "sections": [
       {
         "type": "fill",
-        "title": "Warming up - Fill in the blanks",
+        "title": "Warming Up · Fill in the blanks",
         "passage": "The history of identification\nHave you been asked lately to (1) [[1]] who you are? If so, you probably\nwere not surprised when it happened. There are a lot of (2) [[2]] where you\nhave to do that. When opening a (3) [[3]] , checking into a hotel, getting\non a train or plane, or taking an exam, you are (4) [[4]] to present your ID\ncard, passport or school card. You even need a PIN or fingerprint for authentication\nbefore you can access apps on your cellphone. Identification has become part of our\n(5) [[5]] . But do you know this (6) [[6]] can be (7) [[7]]\nthousands of years?\n\nAs early as about 300 B.C., Shang Yang, an important (8) [[8]] in\nancient China, invented the first known “ID card” called zhaoshentie (照身帖). This\nwas a bamboo slip with the person’s (9) [[9]] engraved on it. In\nEngland, King Henry V issued (10) [[10]] in the 1410s for his subjects\nwho needed to prove their identity while in foreign countries. This is thought to be an\nearly form of “passport.” Photo ID cards, using the technological advancement of\n(11) [[11]] , were used for the first time at an (12) [[12]] in\nPhiladelphia, USA, in 1876. Barclays Bank in London in 1967 became the first place\nin the world where people could (13) [[13]] money from an ATM using a\nPIN. When biometric technology emerged, physiological and behavioral (14) [[14]]\ncould be used to identify a person. In the 1980s, DNA testing was used\nfor the first time in a (15) [[15]] , and in the 1990s iris recognition\ntechnology was used for (16) [[16]] purposes. In 2013, the Apple company (17) [[17]]\nfingerprint recognition into the iPhone 5S and since then, identifying a\nperson through fingerprints has become (18) [[18]] .\n\nScientific and technological advances mean new ways of identification will (19) [[19]]\nin the future. Let’s just wait and see.",
         "answers": [
           "prove",
@@ -31,7 +31,68 @@ window.LISTENING_DATA = [
       },
       {
         "type": "choice",
-        "title": "Choose the best answer",
+        "title": "Academic Listening 1 · Life events",
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "What life event will affect one’s identity according to their last class?",
+            "options": {
+              "A": "Getting a new skill.",
+              "B": "Making new friends.",
+              "C": "Having a new hobby.",
+              "D": "Getting a job."
+            },
+            "correct": "D"
+          },
+          {
+            "number": 2,
+            "prompt": "What is the topic for today’s class?",
+            "options": {
+              "A": "Changing majors.",
+              "B": "School transfer.",
+              "C": "Key events in education.",
+              "D": "Self-identity."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 3,
+            "prompt": "What did Tom want to be in the first place?",
+            "options": {
+              "A": "A professor.",
+              "B": "A journalist.",
+              "C": "A writer.",
+              "D": "A doctor."
+            },
+            "correct": "D"
+          },
+          {
+            "number": 4,
+            "prompt": "Which of the following statements is true about Ben?",
+            "options": {
+              "A": "He changed his major.",
+              "B": "He planned to work in computer science.",
+              "C": "He was not good at biology.",
+              "D": "He was not good at computer science."
+            },
+            "correct": "A"
+          },
+          {
+            "number": 5,
+            "prompt": "Which of the following statements is true about Sonya?",
+            "options": {
+              "A": "Her friends thought she was shy.",
+              "B": "Her parents advised her to study business.",
+              "C": "Her story shows achievements can lead to new identity.",
+              "D": "She was worried about getting a job with psychology."
+            },
+            "correct": "D"
+          }
+        ]
+      },
+      {
+        "type": "choice",
+        "title": "Academic Listening 2 · Beyond the ID card",
         "questions": [
           {
             "number": 1,
@@ -103,7 +164,7 @@ window.LISTENING_DATA = [
       },
       {
         "type": "tf",
-        "title": "True or False",
+        "title": "A Cross-cultural View · True / False",
         "questions": [
           {
             "number": 1,
@@ -145,7 +206,7 @@ window.LISTENING_DATA = [
     "sections": [
       {
         "type": "fill",
-        "title": "Warming up - Fill in the blanks",
+        "title": "Warming Up · Fill in the blanks",
         "passage": "Dieter Rams’ 10 Principles of good design\nDesign is everywhere. The alarm clock that wakes you up every morning, the toothbrush you\nbrush your teeth with, the bike you ride to school, or the high-speed train you take when\ntravelling ... Have you ever (1) [[1]] designs in your life and (2) [[2]], what designs\nare good designs? And what designs are ineffective?\n\nYou may come up with different ideas. There is a famous (3) [[3]] called 10 principles for\ngood design. These principles were developed by Dieter Rams, a German industrial designer.\nHe was the guiding force of Braun, a famous (4) [[4]] products company. Now let’s look at\nthese principles.\n\n1. Good design is (5) [[5]]. Innovative design always develops in line with innovative\ntechnology.\n\n2. Good design makes a product useful. A well-designed product should (6) [[6]] its functions.\n\n3. Good design is aesthetic. Most products are used frequently and their aesthetic quality\ninfluences the (7) [[7]] well-being of the user.\n\n4. Good design makes a product understandable. Ideally, it should be self-explanatory.\n\n5. Good design is unobtrusive. Products are usually used as (8) [[8]], not works of art. Their\ndesigns should therefore be both (9) [[9]] and restrained, to leave room for the user’s\nself-expression.\n\n6. Good design is honest. It does not attempt to (10) [[10]] the consumer with promises\nthat cannot be kept.\n\n7. Good design is long-lasting. It is supposed to last for many years and make a product (11)\n[[11]].\n\n8. Good design is thorough down to the last (12) [[12]]. Nothing can be arbitrary or left to\nchance. Care and accuracy in the design process show respect toward the consumer.\n\n9. Good design is environmentally friendly. It conserves (13) [[13]] and minimizes (14)\n[[14]] throughout the lifecycle of the product.\n\n10. Good design is as simple as possible. Less, but better, because it (15) [[15]] on the\nessential aspects.",
         "answers": [
           "observed",
@@ -167,7 +228,7 @@ window.LISTENING_DATA = [
       },
       {
         "type": "choice",
-        "title": "Choose the best answer",
+        "title": "Academic Listening 1 · Principles of good design",
         "questions": [
           {
             "number": 1,
@@ -216,8 +277,84 @@ window.LISTENING_DATA = [
         ]
       },
       {
+        "type": "choice",
+        "title": "Academic Listening 2 · AR and VR",
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "Which technology alters our perception of reality?",
+            "options": {
+              "A": "AR",
+              "B": "VR",
+              "C": "Both"
+            },
+            "correct": "C"
+          },
+          {
+            "number": 2,
+            "prompt": "Which technology combines the real environment with artificial images?",
+            "options": {
+              "A": "AR",
+              "B": "VR",
+              "C": "Both"
+            },
+            "correct": "A"
+          },
+          {
+            "number": 3,
+            "prompt": "Which technology requires a special headset?",
+            "options": {
+              "A": "AR",
+              "B": "VR",
+              "C": "Both"
+            },
+            "correct": "B"
+          },
+          {
+            "number": 4,
+            "prompt": "Which technology is used for entertainment and play?",
+            "options": {
+              "A": "AR",
+              "B": "VR",
+              "C": "Both"
+            },
+            "correct": "C"
+          },
+          {
+            "number": 5,
+            "prompt": "Which technology is used for training pilots?",
+            "options": {
+              "A": "AR",
+              "B": "VR",
+              "C": "Both"
+            },
+            "correct": "B"
+          },
+          {
+            "number": 6,
+            "prompt": "Which technology is used to train surgeons?",
+            "options": {
+              "A": "AR",
+              "B": "VR",
+              "C": "Both"
+            },
+            "correct": "B"
+          },
+          {
+            "number": 7,
+            "prompt": "Which technology will soon include haptic feedback?",
+            "options": {
+              "A": "AR",
+              "B": "VR",
+              "C": "Both"
+            },
+            "correct": "B"
+          }
+        ]
+      },
+      {
         "type": "tf",
-        "title": "True or False",
+        "title": "A Cross-cultural View · True / False",
         "questions": [
           {
             "number": 1,
@@ -259,7 +396,7 @@ window.LISTENING_DATA = [
     "sections": [
       {
         "type": "fill",
-        "title": "Warming up - Fill in the blanks",
+        "title": "Warming Up · Fill in the blanks",
         "passage": "1\n\nMedical issues for the 21st century\nAdvancesinmoderntechnologyhavebroughtmuch(1) [[1]] .Yet,\nalong with the benefits, there are some health (2) [[2]] . Take hearing loss\nfor example. Some teenagers like to wear headphones for long periods of time and\nlisten to music at a high (3) [[3]] . This might lead to hearing loss, a\nconditionthatcommonlyaffectstheelderlybefore.\n\nObesity is another health threat. Due to the use of computers, most people sit\nlonger than (4) [[4]] generations. This means they have far less\nopportunityfor(5) [[5]] thaninthepast.Asonestudyfound,\npeoplewhoworkover40hoursaweekareabout8%morelikelytobeobese.\n\nOf course, some health risks relate to smartphones. The smartphone has become\nsucha(6) [[6]] thatmanyofuscannot imaginelivingwithoutit. People\nspend an estimated 3.5 hours a day looking at their phones – something that can lead\nto back and neck pain. Smartphones may also cause stomach pain. A 2011 study\nfoundthat16%ofsmartphonesare(7) [[7]] withE.coli,atypeof\n(8) [[8]] that can result in stomach pain. In addition to physical risks,\npsychologicalproblemsmayemergewhenpeoplebecomeoverly\n(9) [[9]] their phones. Constantly checking social media may\ncausestress, and people mayfeel (10) [[10]] when unable to access\ntheirmobilephones.\n\nNowthatyouknowthehealthrisksrelatedtomoderntechnology,trytouseyour\nelectronicdevices(11) [[11]] .Don’tletthemtakeoveryourlifeand\n(12) [[12]] yourphysicalandpsychologicalhealth.",
         "answers": [
           "convenience",
@@ -277,8 +414,24 @@ window.LISTENING_DATA = [
         ]
       },
       {
+        "type": "fill",
+        "title": "Academic Listening 1 · Germ myths",
+        "passage": "Germ myths\n\nGeneral information\n(1) [[1]] are bacteria and viruses that can cause diseases.\nMost germs are (2) [[2]] to us!\n\nMoney\n(3) [[3]] and (4) [[4]] pick up bacteria and viruses as they circulate.\n\nRecirculated air\nAir filters on planes remove roughly (5) [[5]]% of bacteria and viruses.\nPlane air is refreshed (6) [[6]] times an hour; office air is refreshed (7) [[7]] times an hour.\n\nKitchens\nCleaning with sponges and cloths may (8) [[8]] germs.\nAny food dropped on the floor is (9) [[9]] to eat.",
+        "answers": [
+          "germs",
+          "harmless",
+          "banknotes",
+          "coins",
+          "99.9",
+          "20",
+          "12",
+          "spread",
+          "unsafe"
+        ]
+      },
+      {
         "type": "choice",
-        "title": "Choose the best answer",
+        "title": "Academic Listening 2 · Disease detectives",
         "questions": [
           {
             "number": 1,
@@ -328,7 +481,7 @@ window.LISTENING_DATA = [
       },
       {
         "type": "tf",
-        "title": "True or False",
+        "title": "A Cross-cultural View · True / False",
         "questions": [
           {
             "number": 1,
@@ -370,7 +523,7 @@ window.LISTENING_DATA = [
     "sections": [
       {
         "type": "fill",
-        "title": "Warming up - Fill in the blanks",
+        "title": "Warming Up · Fill in the blanks",
         "passage": "1\n\nThink green – the three Rs\nAs the saying goes, “Lucid waters and lush mountains are\n(1) [[1]] assets.” ( 绿 水青 山 就是 金 山银 山 。 ) Maintaining a green\nenvironment is essential to every person on the planet. The first step is to go green,\nbut how? The three Rs principles can give you a clue.\n\nWhat are the three Rs? They stand for \n\nReduce, \n\nReuse, and \n\nRecycle. The three Rs\nare a waste management process to cut down on our daily carbon footprints. They\nwork together to reduce waste and (2) [[2]] energy and natural\nresources. Now let’s see what we can do with the three Rs on a daily basis.\n\nThe most effective way is to reduce waste. This can be done by following a few\n(3) [[3]] :\nReduce\n\n Find ways to save energy and resources, such as by using\n(4) [[4]] light bulbs, closing the tap while\nbrushing your teeth, and taking a shower rather than filling up the\nbathtub.\n\n Avoid (5) [[5]] packaging, especially those with\nseveral materials like foil, paper, and plastics. These materials are\ndifficult to recycle, plus you have to pay for them.\n\n Buy (6) [[6]] goods. Items that are well-built or that have\na long shelf life will last longer. They will save you money\n(7) [[7]] while also saving landfill space.\n\nIf you are thinking of throwing away a used item, stop and consider how it can\nbe reused.\nReuse\n\n Bring your own shopping bags when you go shopping. Do not take\nany plastic bags from the store unless you really need one.\n\n Keep glass jars and use them to store things. Use old newspapers to\n(8) [[8]] things.\n\n (9) [[9]] unwanted items like old clothes, toys,\nbooks, (10) [[10]] and furniture to charities or to\nothers who can use them.\n\n2\n\nAfter implementing (11) [[11]] , we begin to learn more\nabout what is and isn’t recyclable, right? Here is what to consider when you recycle:\nRecycle\n\n Check the collection points and drop-off locations to see what are\naccepted, and begin collecting them. Recyclable items are:\n(12) [[12]] , paper, glass, cardboard, plastics, and\nelectronic devices.\n\n Avoid packaging that can’t be recycled. Make sure that recyclable\ncans and bottles are (13) [[13]] and\n(14) [[14]] clean before being placed in the garbage can.\n\n Buy (15) [[15]] products or products that are made\nof recycled materials.\n\nThese are a few suggestions. For sure, you can think of other ways to reduce,\nreuse and recycle. Practicing the three Rs of waste management will protect the\nenvironment and allow us to (16) [[16]] the numerous benefits of going\ngreen.\n\nAcademic listening 1 (自命题)\n\nListening 1 Summary: Kindness as a Survival Skill\n\n1. A Woman’s Act of\nKindness\n一位女士的善举\n\nA woman in South Carolina went into a small café and paid\n$100 for a cup of coffee. She told the café to use the extra\nmoney for customers who needed it.\n\n2. Kindness in a\nDifficult Economic\nSituation\n困难经济时期的互助\n\nAs word of the woman’s [[17]] spread,\nmore customers began to leave extra money. During a bad\neconomy, people realized they needed to help each other\nthrough difficult times.\n\n3. Kindness and\nReciprocity\n善良与互惠\n\nPeople are kind to each other to ensure survival. Helping\none another is in everyone’s best [[18]] .\n\nKindness helps people connect and create a sense of\ncommunity. People encourage reciprocity because it helps\neveryone survive.\n\n4. Two Types of\nReciprocity\n\nThere are two types of reciprocity. Direct reciprocity\ninvolves two people agreeing to a specific",
         "answers": [
           "invaluable",
@@ -395,7 +548,57 @@ window.LISTENING_DATA = [
       },
       {
         "type": "choice",
-        "title": "Choose the best answer",
+        "title": "Academic Listening 1 · Kindness as a survival skill",
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "How does the speaker define “direct reciprocity”?",
+            "options": {
+              "A": "As a bond.",
+              "B": "As a sense of trust.",
+              "C": "As a specific exchange.",
+              "D": "As an advantage."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 2,
+            "prompt": "According to the speaker, why does indirect reciprocity work?",
+            "options": {
+              "A": "Because people feel they can ask for money.",
+              "B": "Because people feel they can ask for help.",
+              "C": "Because people want to distribute supplies.",
+              "D": "Because people don’t need to risk their lives."
+            },
+            "correct": "B"
+          },
+          {
+            "number": 3,
+            "prompt": "Why are food, water, and medical supplies mentioned?",
+            "options": {
+              "A": "As an example of direct reciprocity.",
+              "B": "As an example of indirect reciprocity.",
+              "C": "As an example of risks people take.",
+              "D": "As an example of natural disasters."
+            },
+            "correct": "B"
+          },
+          {
+            "number": 4,
+            "prompt": "According to the speaker, why is it in our best interest to create a sense of community?",
+            "options": {
+              "A": "To know each other.",
+              "B": "To ensure survival.",
+              "C": "To improve security.",
+              "D": "To have a sense of belonging."
+            },
+            "correct": "B"
+          }
+        ]
+      },
+      {
+        "type": "choice",
+        "title": "Academic Listening 2 · Building for the future",
         "questions": [
           {
             "number": 1,
@@ -456,7 +659,7 @@ window.LISTENING_DATA = [
       },
       {
         "type": "tf",
-        "title": "True or False",
+        "title": "A Cross-cultural View · True / False",
         "questions": [
           {
             "number": 1,
@@ -493,7 +696,7 @@ window.LISTENING_DATA = [
     "sections": [
       {
         "type": "fill",
-        "title": "Warming up - Fill in the blanks",
+        "title": "Warming Up · Fill in the blanks",
         "passage": "With [[1]] in Internet technology, cybercrime is [[2]]. Experts say that modern\ncriminals can steal more with a [[3]] than they can with a gun. Internet technology has not\nonly given traditional crimes such as fraud a new form, but also brought cybercrimes like\nhacking. Let’s look at these cybercrimes together.\n\nFraud is a crime that [[4]] victims out of money or property. Internet fraud is similar. Criminals\nuse the Internet to cheat others to get money or property.\n\nBesides fraud, there’s ransomware. Holding someone or something for ransom means refusing\nto release it until money is paid. Ransomware works in the same way. Criminals will use\nransomware to [[5]] to publish the victim’s data, or to [[6]] their access to their own data,\nuntil a huge ransom is paid.\n\nTo hack means to cut or chop. In cyberworld, hacking involves [[7]] breaking into a computer\nsystem or network. Usually hackers do it either to make a [[8]], or to [[9]] secret or important\ninformation to use or sell.\n\nPhishing comes from the analogy to “fishing.” Phishing is the crime of tricking people into giving\n[[10]] information. By faking official websites or by sending emails and text messages,\ncriminals try to get usernames, passwords and [[11]] information.\n\nThough cybercrime has a short history, it is now a major [[12]] threat. Cybercrime prevention\nneeds our [[13]] effort and every Internet user’s awareness of risks.",
         "answers": [
           "advancements",
@@ -513,7 +716,57 @@ window.LISTENING_DATA = [
       },
       {
         "type": "choice",
-        "title": "Choose the best answer",
+        "title": "Academic Listening 1 · Ask an expert",
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "Who is the guest expert of the weekly show?",
+            "options": {
+              "A": "An editor who works for the Macmillan Dictionary.",
+              "B": "An editor from the respected magazine Business Insider.",
+              "C": "A law professor at Pennbrook University.",
+              "D": "An expert from the finance company Experian."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 2,
+            "prompt": "What case did Business Insider report in 2015?",
+            "options": {
+              "A": "Unwanted advertising was displayed on a respected magazine.",
+              "B": "A finance company was broken into.",
+              "C": "A government computer system was hacked.",
+              "D": "Fifteen million customers’ personal information was stolen."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 3,
+            "prompt": "Why is computer piracy illegal?",
+            "options": {
+              "A": "Because it destroys the film industry.",
+              "B": "Because it endangers digital security.",
+              "C": "Because it causes social discrimination.",
+              "D": "Because it violates intellectual property."
+            },
+            "correct": "D"
+          },
+          {
+            "number": 4,
+            "prompt": "What is the punishment for selling illegally downloaded movies?",
+            "options": {
+              "A": "Up to a year in jail and a fine of $100,000.",
+              "B": "Up to a year in jail and a fine of $250,000.",
+              "C": "Five years in jail and a penalty of up to $150,000.",
+              "D": "Five years in jail and a penalty of $250,000."
+            },
+            "correct": "D"
+          }
+        ]
+      },
+      {
+        "type": "choice",
+        "title": "Academic Listening 2 · Protect yourself online",
         "questions": [
           {
             "number": 1,
@@ -574,7 +827,7 @@ window.LISTENING_DATA = [
       },
       {
         "type": "tf",
-        "title": "True or False",
+        "title": "A Cross-cultural View · True / False",
         "questions": [
           {
             "number": 1,
@@ -611,7 +864,7 @@ window.LISTENING_DATA = [
     "sections": [
       {
         "type": "fill",
-        "title": "Warming up - Fill in the blanks",
+        "title": "Warming Up · Fill in the blanks",
         "passage": "Transportation is [[1]] to modern life. As you try to [[2]] what the future of\ntransportation will be like, be sure to consider these three new ways of transportation.\n\nThe first type of new transportation I would like to introduce is the [[3]]. From film-making to\nemergency response to delivering packages, drones can be used in a [[4]] of fields. In\ntransportation alone, the [[5]] of drones is estimated to reach $13 billion during\nthis decade alone. Chinese companies are [[6]] this industry, having captured 70 percent of\nthe global market.\n\nNext, I’ll talk about a big change in the ways we [[7]]. Artificial intelligence is [[8]] to\nmake driving a thing of the past, because major manufacturers are planning to put AI behind the\nwheel. When perfected, [[9]] vehicle technology should lead to safer road conditions, and\nenhance [[10]]. Soon, everyone can sleep or read as they ride!\n\nThe last type is called the “Hyperloop.” It was first put forward by science fiction writers! A\nHyperloop is a sealed [[11]] inside a [[12]], propelled by magnetic [[13]]. It will\ntake you in less than two hours from Beijing to Guangzhou. That’s because the “Hyperloop” will\nspeed at more than [[14]].\n\nWhat is your vision of the future transportation? Let’s stay curious and brave to bring more\nwonderful [[15]] into reality.",
         "answers": [
           "essential",
@@ -632,8 +885,24 @@ window.LISTENING_DATA = [
         ]
       },
       {
+        "type": "fill",
+        "title": "Academic Listening 1 · Drone-free skies",
+        "passage": "Listen for the words that reveal bias in the discussion.\n\n1. “It’s (1) [[1]] irresponsible.”\n2. “Their noise (2) [[2]] destroys other people’s lives.”\n3. The drone landed on her son’s (3) [[3]].\n4. “We’re talking about a (4) [[4]], tiny percentage.”\n5. “It’ll take (5) [[5]] to find the leak.”\n6. “There hasn’t been a single death or serious injury — (6) [[6]].”\n7. “It’s clear that drones are (7) [[7]] safe.”\n8. “It was absolutely (8) [[8]] at the time.”\n9. “There are (9) [[9]] of drones out there that aren’t harmless.”",
+        "answers": [
+          "totally",
+          "pollution",
+          "bed",
+          "tiny",
+          "forever",
+          "not one",
+          "incredibly",
+          "terrifying",
+          "billions"
+        ]
+      },
+      {
         "type": "choice",
-        "title": "Choose the best answer",
+        "title": "Academic Listening 2 · Hyperloops",
         "questions": [
           {
             "number": 1,
@@ -683,7 +952,7 @@ window.LISTENING_DATA = [
       },
       {
         "type": "tf",
-        "title": "True or False",
+        "title": "A Cross-cultural View · True / False",
         "questions": [
           {
             "number": 1,
