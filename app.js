@@ -54,6 +54,18 @@ function readingFillHTML(question, id) {
     const content = row.map((part, i) => {
       if (part.kind === 'text') return esc(numbered && i === 0 ? match[2] : part.value);
       const bi = blank++;
+      const stored = (saved[id] || [])[bi] || '';
+      const options = optionGroups[bi];
+      if (options?.length) {
+        const menu = options.map(option => {
+          const letter = option[0];
+          const selected = norm(stored) === norm(letter) ? ' selected' : '';
+          return '<option value="' + esc(letter) + '"' + selected + '>' + esc(option) + '</option>';
+        }).join('');
+        return '<select class="blank readingInlineSelect" data-id="' + id + '" data-bi="' + bi +
+          '" aria-label="第 ' + (bi + 1) + ' 空">' +
+          '<option value="">第 ' + (bi + 1) + ' 空</option>' + menu + '</select>';
+      }
       const value = esc((saved[id] || [])[bi] || '');
       return '<input class="blank" data-id="' + id + '" data-bi="' + bi +
         '" value="' + value + '" aria-label="第 ' + (bi + 1) + ' 空" autocomplete="off">';
@@ -62,46 +74,24 @@ function readingFillHTML(question, id) {
       ? '<div class="readingSentence"><b>' + match[1] + '</b><div>' + content + '</div></div>'
       : '<div class="passage readingCloze">' + content + '</div>';
   }).join('');
-  const choices = optionGroups.map((options, i) =>
-    '<div class="readingChoiceGroup"><b>第 ' + (i + 1) + ' 空</b><div class="readingChoices">' +
-    options.map(option => '<button type="button" data-fill-index="' + i + '" data-fill-letter="' +
-      esc(option[0]) + '">' + esc(option) + '</button>').join('') + '</div></div>'
-  ).join('');
   return '<div class="readingFill">' +
     (instruction ? '<p class="readingInstruction">' + esc(instruction) + '</p>' : '') +
     (bank.length ? '<div class="readingBank"><strong>备选词库</strong><div>' +
       bank.map(word => '<span>' + esc(word) + '</span>').join('') + '</div></div>' : '') +
-    sentences + (choices ? '<div class="readingChoiceList"><strong>各空备选项</strong>' + choices + '</div>' : '') +
-    (note ? '<p class="readingNote">' + esc(note) + '</p>' : '') + '</div>';
+    sentences + (optionGroups.length ? '<p class="readingNote">点开文中的空格，选择对应的词或短语。</p>' : '') +
+    (note && !optionGroups.length ? '<p class="readingNote">' + esc(note) + '</p>' : '') + '</div>';
 }
 
 function setupReadingFill() {
   if (!document.getElementById('readingFillStyles')) {
     const style = document.createElement('style');
     style.id = 'readingFillStyles';
-    style.textContent = ".readingFill{line-height:1.75;margin:0 0 1.2rem}\n.readingFill .blank{width:clamp(104px,24vw,175px);max-width:100%;margin:.22em .2em;vertical-align:baseline}\n.readingInstruction{margin:0 0 1rem;font-size:.95rem;color:#425b68}\n.readingBank,.readingChoiceList{background:#f2f9f8;border:1px solid #d5e7e4;border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem}\n.readingBank>strong,.readingChoiceList>strong{display:block;color:#196860;margin-bottom:.45rem}\n.readingBank>div,.readingChoices{display:flex;flex-wrap:wrap;gap:.45rem}\n.readingBank span,.readingChoices button{background:white;border:1px solid #cbdedb;border-radius:8px;padding:.22rem .6rem;color:#233f47;font:inherit;overflow-wrap:anywhere;max-width:100%}\n.readingChoices button{min-height:42px;cursor:pointer}\n.readingChoices button[aria-pressed=\"true\"]{background:#d9f0eb;border-color:#278478;color:#134e48}\n.readingSentence{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.55rem;padding:.6rem 0;border-bottom:1px solid #e7efed}\n.readingSentence>b,.readingChoiceGroup>b{color:#196860;font-size:.9rem}\n.readingFill .readingCloze{white-space:pre-line;line-height:1.8}\n.readingChoiceList{margin-top:.8rem}\n.readingChoiceGroup+.readingChoiceGroup{margin-top:.65rem}\n.readingNote{color:#485c65;font-size:.85rem;margin:.85rem 0 0}\n@media(max-width:520px){.readingBank,.readingChoiceList{padding:.65rem}.readingSentence{gap:.3rem}}";
+    style.textContent = ".readingFill{line-height:1.75;margin:0 0 1.2rem}\n.readingFill .blank{width:clamp(104px,24vw,175px);max-width:100%;margin:.22em .2em;vertical-align:baseline}\n.readingInstruction{margin:0 0 1rem;font-size:.95rem;color:#425b68}\n.readingBank{background:#f2f9f8;border:1px solid #d5e7e4;border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem}\n.readingBank>strong>strong{display:block;color:#196860;margin-bottom:.45rem}\n.readingBank>div{display:flex;flex-wrap:wrap;gap:.45rem}\n.readingBank span{background:white;border:1px solid #cbdedb;border-radius:8px;padding:.22rem .6rem;color:#233f47;font:inherit;overflow-wrap:anywhere;max-width:100%}\n.readingSentence{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.55rem;padding:.6rem 0;border-bottom:1px solid #e7efed}\n.readingSentence>b{color:#196860;font-size:.9rem}\n.readingFill .readingCloze{white-space:pre-line;line-height:1.8}\n.readingChoiceGroup+.readingChoiceGroup{margin-top:.65rem}\n.readingNote{color:#485c65;font-size:.85rem;margin:.85rem 0 0}\n@media(max-width:520px){.readingBank{padding:.65rem}.readingSentence{gap:.3rem}}\n.readingFill .readingInlineSelect{box-sizing:border-box;width:auto;min-width:7em;max-width:min(100%,15em);min-height:44px;font:inherit;font-size:max(16px,.9em);cursor:pointer;background:#f4fbfa;color:#164a46;padding:.3em .45em}\n.readingFill .readingInlineSelect.correctInput{color:#135d35;background:#e6f7ec}.readingFill .readingInlineSelect.wrongInput{color:#812737;background:#fff0f2}";
     document.head.append(style);
   }
-  app.querySelectorAll('.readingChoiceList').forEach(list => {
-    const article = list.closest('article');
-    const inputs = Array.from(article.querySelectorAll('.blank'));
-    const buttons = Array.from(list.querySelectorAll('button[data-fill-index]'));
-    const refresh = () => buttons.forEach(button => {
-      const input = inputs[Number(button.dataset.fillIndex)];
-      button.setAttribute('aria-pressed', String(norm(input?.value) === norm(button.dataset.fillLetter)));
-    });
-    buttons.forEach(button => button.addEventListener('click', () => {
-      const input = inputs[Number(button.dataset.fillIndex)];
-      if (!input) return;
-      input.value = button.dataset.fillLetter;
-      input.dispatchEvent(new Event('input', { bubbles: true }));
-    }));
-    inputs.forEach(input => input.addEventListener('input', refresh));
-    refresh();
-  });
 }
 
-function reading(unit){setMobileNavLabel(`英语读写 · Unit ${unit}`);const u=QUIZ_DATA.find(x=>x.unit===unit);let html=`<div class="topline"><h1>英语读写 Unit ${unit}</h1><div class="progress unitProgress" id="unitProgress"></div></div>`;u.questions.forEach(q=>{const id=`r-${unit}-${q.number}`;html+=`<article class="question" id="${id}"><div class="qmeta"><b>Q${q.number}</b><span>${esc(q.type)}</span></div>`;if(q.wordBank?.length)html+=`<div class="wordBank">${q.wordBank.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;if(q.kind==='choice'){html+=`<div class="prompt">${esc(q.content[0]?.value)}</div>`+q.options.map((o,i)=>`<label class="option"><input type="radio" name="${id}" value="${esc(o)}" ${saved[id]===o?'checked':''} onchange="setAns('${id}',this.value)"><span>${String.fromCharCode(65+i)}. ${esc(o)}</span></label>`).join('');}else if(q.kind==='subjective'){html+=`<div class="prompt">${esc(q.content[0]?.value)}</div><textarea class="textarea" oninput="setAns('${id}',this.value)">${esc(saved[id]||'')}</textarea>`;}else{html+=readingFillHTML(q,id);}html+=`<button class="primary qsubmit" onclick="submitReadingQuestion(${unit},${q.number})">提交本题并对答案</button><div class="feedback" hidden></div></article>`;});html+=`<div class="actions"><button class="secondary" onclick="resetUnit('r-${unit}-')">清空本单元答案</button></div>`;app.innerHTML=html;document.querySelectorAll('.blank').forEach(el=>el.addEventListener('input',()=>{let a=saved[el.dataset.id]||[];a[+el.dataset.bi]=el.value;setAns(el.dataset.id,a);}));setupReadingFill();setupPager('reading',unit);}
+function reading(unit){setMobileNavLabel(`英语读写 · Unit ${unit}`);const u=QUIZ_DATA.find(x=>x.unit===unit);let html=`<div class="topline"><h1>英语读写 Unit ${unit}</h1><div class="progress unitProgress" id="unitProgress"></div></div>`;u.questions.forEach(q=>{const id=`r-${unit}-${q.number}`;html+=`<article class="question" id="${id}"><div class="qmeta"><b>Q${q.number}</b><span>${esc(q.type)}</span></div>`;if(q.wordBank?.length)html+=`<div class="wordBank">${q.wordBank.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;if(q.kind==='choice'){html+=`<div class="prompt">${esc(q.content[0]?.value)}</div>`+q.options.map((o,i)=>`<label class="option"><input type="radio" name="${id}" value="${esc(o)}" ${saved[id]===o?'checked':''} onchange="setAns('${id}',this.value)"><span>${String.fromCharCode(65+i)}. ${esc(o)}</span></label>`).join('');}else if(q.kind==='subjective'){html+=`<div class="prompt">${esc(q.content[0]?.value)}</div><textarea class="textarea" oninput="setAns('${id}',this.value)">${esc(saved[id]||'')}</textarea>`;}else{html+=readingFillHTML(q,id);}html+=`<button class="primary qsubmit" onclick="submitReadingQuestion(${unit},${q.number})">提交本题并对答案</button><div class="feedback" hidden></div></article>`;});html+=`<div class="actions"><button class="secondary" onclick="resetUnit('r-${unit}-')">清空本单元答案</button></div>`;app.innerHTML=html;document.querySelectorAll('.blank').forEach(el=>el.addEventListener(el.tagName==='SELECT'?'change':'input',()=>{let a=saved[el.dataset.id]||[];a[+el.dataset.bi]=el.value;setAns(el.dataset.id,a);}));setupReadingFill();setupPager('reading',unit);}
 function submitReadingQuestion(unit,num){const q=QUIZ_DATA.find(x=>x.unit===unit).questions.find(x=>x.number===num),id=`r-${unit}-${num}`,box=document.getElementById(id),fb=box.querySelector('.feedback'),ans=saved[id];let ok=false,msg='';if(q.kind==='subjective'){msg=`<b>参考答案：</b>${esc(q.reference||'请自行核对')}`;box.classList.remove('wrong');box.classList.add('correct');fb.className='feedback';ok=true;}else if(q.kind==='choice'){ok=norm(ans)===norm(q.correct[0]);msg=ok?'回答正确':`你的答案：${esc(ans||'未作答')}<br>正确答案：${esc(q.correct[0]||'未提供')}`;box.classList.toggle('correct',ok);box.classList.toggle('wrong',!ok);fb.className='feedback '+(ok?'good':'bad');markChoiceOptions(box,q.correct[0],ans);}else{const arr=ans||[];ok=q.correct.every((x,i)=>norm(x)===norm(arr[i]));msg=ok?'全部填写正确':`正确答案：${q.correct.map((x,i)=>`${i+1}. ${esc(x)}`).join('； ')}`;box.classList.toggle('correct',ok);box.classList.toggle('wrong',!ok);fb.className='feedback '+(ok?'good':'bad');markBlankInputs(box,q.correct,arr);}setStatus(id,ok?'correct':'wrong');fb.innerHTML=msg+answerNextButton();fb.hidden=false;}
 function submitReading(unit){const u=QUIZ_DATA.find(x=>x.unit===unit);let total=0,got=0,missing=0;u.questions.forEach(q=>{const id=`r-${unit}-${q.number}`,box=document.getElementById(id),fb=box.querySelector('.feedback'),ans=saved[id];let ok=false;if(q.kind==='subjective'){fb.innerHTML=`<b>参考答案：</b>${esc(q.reference||'请自行核对')}`;fb.className='feedback';fb.hidden=false;return;}total++;if(q.kind==='choice'){if(!ans)missing++;ok=norm(ans)===norm(q.correct[0]);fb.innerHTML=ok?'回答正确':`正确答案：${esc(q.correct[0]||'未提供')}`;}else{const arr=ans||[];if(arr.length<q.correct.length||arr.some(x=>!x))missing++;ok=q.correct.every((x,i)=>norm(x)===norm(arr[i]));fb.innerHTML=ok?'全部填写正确':`正确答案：${q.correct.map((x,i)=>`${i+1}. ${esc(x)}`).join('； ')}`;}if(ok)got++;box.classList.toggle('correct',ok);box.classList.toggle('wrong',!ok);fb.className='feedback '+(ok?'good':'bad');fb.hidden=false;});if(missing&&!confirm(`还有 ${missing} 道客观题未完成，仍要提交吗？`))return;alert(`客观题得分：${got} / ${total}`);}
 function listeningId(unit,sidx,suffix=''){return sidx===0?`l-${unit}-fill`:`l-${unit}-s${sidx}${suffix?'-'+suffix:''}`;}
