@@ -75,10 +75,10 @@ function readingFillHTML(question, id) {
       : '<div class="passage readingCloze">' + content + '</div>';
   }).join('');
   return '<div class="readingFill">' +
-    (instruction ? '<p class="readingInstruction">' + esc(instruction) + '</p>' : '') +
+    (instruction || optionGroups.length ? '<p class="readingInstruction">' + esc(instruction || '点开文中的每个空格，选择最合适的词或短语。') + '</p>' : '') +
     (bank.length ? '<div class="readingBank"><strong>备选词库</strong><div>' +
       bank.map(word => '<span>' + esc(word) + '</span>').join('') + '</div></div>' : '') +
-    sentences + (optionGroups.length ? '<p class="readingNote">点开文中的空格，选择对应的词或短语。</p>' : '') +
+    sentences +
     (note && !optionGroups.length ? '<p class="readingNote">' + esc(note) + '</p>' : '') + '</div>';
 }
 
@@ -86,7 +86,7 @@ function setupReadingFill() {
   if (!document.getElementById('readingFillStyles')) {
     const style = document.createElement('style');
     style.id = 'readingFillStyles';
-    style.textContent = ".readingFill{line-height:1.75;margin:0 0 1.2rem}\n.readingFill .blank{width:clamp(104px,24vw,175px);max-width:100%;margin:.22em .2em;vertical-align:baseline}\n.readingInstruction{margin:0 0 1rem;font-size:.95rem;color:#425b68}\n.readingBank{background:#f2f9f8;border:1px solid #d5e7e4;border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem}\n.readingBank>strong>strong{display:block;color:#196860;margin-bottom:.45rem}\n.readingBank>div{display:flex;flex-wrap:wrap;gap:.45rem}\n.readingBank span{background:white;border:1px solid #cbdedb;border-radius:8px;padding:.22rem .6rem;color:#233f47;font:inherit;overflow-wrap:anywhere;max-width:100%}\n.readingSentence{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.55rem;padding:.6rem 0;border-bottom:1px solid #e7efed}\n.readingSentence>b{color:#196860;font-size:.9rem}\n.readingFill .readingCloze{white-space:pre-line;line-height:1.8}\n.readingChoiceGroup+.readingChoiceGroup{margin-top:.65rem}\n.readingNote{color:#485c65;font-size:.85rem;margin:.85rem 0 0}\n@media(max-width:520px){.readingBank{padding:.65rem}.readingSentence{gap:.3rem}}\n.readingFill .readingInlineSelect{box-sizing:border-box;width:auto;min-width:7em;max-width:min(100%,15em);min-height:44px;font:inherit;font-size:max(16px,.9em);cursor:pointer;background:#f4fbfa;color:#164a46;padding:.3em .45em}\n.readingFill .readingInlineSelect.correctInput{color:#135d35;background:#e6f7ec}.readingFill .readingInlineSelect.wrongInput{color:#812737;background:#fff0f2}";
+    style.textContent = ".readingFill{line-height:1.75;margin:0 0 1.2rem}\n.readingFill .blank{width:clamp(104px,24vw,175px);max-width:100%;margin:.22em .2em;vertical-align:baseline}\n.readingInstruction{margin:0 0 1rem;padding:.35rem 0 .65rem;border-bottom:1px solid #d5e7e4;font-size:.98rem;font-weight:700;line-height:1.55;color:#234652}\n.readingBank{background:#f2f9f8;border:1px solid #d5e7e4;border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem}\n.readingBank>strong>strong{display:block;color:#196860;margin-bottom:.45rem}\n.readingBank>div{display:flex;flex-wrap:wrap;gap:.45rem}\n.readingBank span{background:white;border:1px solid #cbdedb;border-radius:8px;padding:.22rem .6rem;color:#233f47;font:inherit;overflow-wrap:anywhere;max-width:100%}\n.readingSentence{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.55rem;padding:.6rem 0;border-bottom:1px solid #e7efed}\n.readingSentence>b{color:#196860;font-size:.9rem}\n.readingFill .readingCloze{white-space:pre-line;line-height:1.8}\n.readingChoiceGroup+.readingChoiceGroup{margin-top:.65rem}\n.readingNote{color:#485c65;font-size:.85rem;margin:.85rem 0 0}\n@media(max-width:520px){.readingBank{padding:.65rem}.readingSentence{gap:.3rem}}\n.readingFill .readingInlineSelect{box-sizing:border-box;width:auto;min-width:7em;max-width:min(100%,15em);min-height:44px;font:inherit;font-size:max(16px,.9em);cursor:pointer;background:#f4fbfa;color:#164a46;padding:.3em .45em}\n.readingFill .readingInlineSelect.correctInput{color:#135d35;background:#e6f7ec}.readingFill .readingInlineSelect.wrongInput{color:#812737;background:#fff0f2}";
     document.head.append(style);
   }
 }
