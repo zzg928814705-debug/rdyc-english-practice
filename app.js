@@ -10,7 +10,98 @@ function setMobileNavLabel(text){document.querySelector('#mobileNavLabel').textC
 function home(){app.classList.remove('quizMode');app.innerHTML=`<div class="hero"><div class="heroTag">✦ 研究生英语自主学习空间</div><h1>每天进步一点，<br>把英语练习变得更轻松。</h1><p>选择课程和单元开始练习。每道题独立提交、即时核对答案，学习记录会自动保存在当前设备。</p></div><div class="courseGrid"><div class="courseCard"><div class="courseIcon">R</div><h2>英语读写</h2><p>覆盖词汇、篇章填空、单项选择与翻译练习。</p><div class="courseMeta"><span>8 个单元</span><span>150 道题</span></div><button onclick="course('reading')">开始读写练习</button></div><div class="courseCard"><div class="courseIcon">L</div><h2>英语听说</h2><p>无需音频，专注挖空填词、选择与 T/F 判断。</p><div class="courseMeta"><span>6 个单元</span><span>192 个作答项</span></div><button onclick="course('listening')">开始听说练习</button></div></div>`;}
 function course(kind){app.classList.remove('quizMode');const data=kind==='reading'?QUIZ_DATA:LISTENING_DATA;app.innerHTML=`<div class="topline"><div><div class="heroTag" style="color:var(--teal);background:var(--tealSoft);border:0">${kind==='reading'?'READING & WRITING':'LISTENING & SPEAKING'}</div><h1>${kind==='reading'?'英语读写':'英语听说'}</h1></div><div class="progress">请选择练习单元</div></div><div class="unitCards">${data.map(u=>`<div class="unitCard" onclick="${kind==='reading'?'reading':'listening'}(${u.unit})"><h2>Unit ${u.unit}</h2><p>${u.title||u.questions?.length+' 道题'}</p></div>`).join('')}</div>`;}
 function setAns(id,val){saved[id]=val;persist();}
-function reading(unit){setMobileNavLabel(`英语读写 · Unit ${unit}`);const u=QUIZ_DATA.find(x=>x.unit===unit);let html=`<div class="topline"><h1>英语读写 Unit ${unit}</h1><div class="progress unitProgress" id="unitProgress"></div></div>`;u.questions.forEach(q=>{const id=`r-${unit}-${q.number}`;html+=`<article class="question" id="${id}"><div class="qmeta"><b>Q${q.number}</b><span>${esc(q.type)}</span></div>`;if(q.wordBank?.length)html+=`<div class="wordBank">${q.wordBank.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;if(q.kind==='choice'){html+=`<div class="prompt">${esc(q.content[0]?.value)}</div>`+q.options.map((o,i)=>`<label class="option"><input type="radio" name="${id}" value="${esc(o)}" ${saved[id]===o?'checked':''} onchange="setAns('${id}',this.value)"><span>${String.fromCharCode(65+i)}. ${esc(o)}</span></label>`).join('');}else if(q.kind==='subjective'){html+=`<div class="prompt">${esc(q.content[0]?.value)}</div><textarea class="textarea" oninput="setAns('${id}',this.value)">${esc(saved[id]||'')}</textarea>`;}else{let bi=0;html+=`<div class="passage">${q.content.map(x=>x.kind==='text'?esc(x.value):`<input class="blank" data-id="${id}" data-bi="${bi}" value="${esc((saved[id]||[])[bi++]||'')}">`).join(' ')}</div>`;}html+=`<button class="primary qsubmit" onclick="submitReadingQuestion(${unit},${q.number})">提交本题并对答案</button><div class="feedback" hidden></div></article>`;});html+=`<div class="actions"><button class="secondary" onclick="resetUnit('r-${unit}-')">清空本单元答案</button></div>`;app.innerHTML=html;document.querySelectorAll('.blank').forEach(el=>el.addEventListener('input',()=>{let a=saved[el.dataset.id]||[];a[+el.dataset.bi]=el.value;setAns(el.dataset.id,a);}));setupPager('reading',unit);}
+
+function readingFillParts(question) {
+  const parts = question.content.slice();
+  const isNumbered = /Vocabulary B/i.test(question.type);
+  const hasClozeBank = /^There are ten blanks in the following passage/i.test(parts[0]?.value || '');
+  const instruction = isNumbered || hasClozeBank ? parts.shift().value : '';
+  let bank = question.wordBank || [];
+  if (!bank.length && isNumbered) {
+    const first = parts.findIndex(part => /^1\.\s/.test(part.value || ''));
+    if (first > 0) bank = parts.splice(0, first).map(part => part.value);
+  } else if (!bank.length && hasClozeBank) {
+    while (parts[0]?.kind === 'text' && /^[a-z][a-z -]{0,29}$/i.test(parts[0].value)) {
+      bank.push(parts.shift().value);
+    }
+  }
+  const note = parts.at(-1)?.value || '';
+  const hasNote = /^[（(]\s*注意/.test(note);
+  if (hasNote) parts.pop();
+  const optionStart = parts.findIndex((part, i) =>
+    /^1\.$/.test(part.value || '') && /^A\.\s/.test(parts[i + 1]?.value || ''));
+  const optionGroups = [];
+  if (optionStart >= 0) {
+    for (const part of parts.splice(optionStart)) {
+      if (/^\d+\.$/.test(part.value || '')) optionGroups.push([]);
+      else optionGroups.at(-1).push(part.value);
+    }
+  }
+  const rows = [[]];
+  for (const part of parts) {
+    if (isNumbered && /^\d+\.(?:\s|$)/.test(part.value || '') && rows.at(-1).length) rows.push([]);
+    rows.at(-1).push(part);
+  }
+  return { instruction, bank: [...new Set(bank)], rows, optionGroups, note: hasNote ? note : '' };
+}
+
+function readingFillHTML(question, id) {
+  const { instruction, bank, rows, optionGroups, note } = readingFillParts(question);
+  let blank = 0;
+  const sentences = rows.map(row => {
+    const match = row[0]?.value?.match(/^(\d+)\.\s*(.*)$/);
+    const numbered = rows.length > 1 && match;
+    const content = row.map((part, i) => {
+      if (part.kind === 'text') return esc(numbered && i === 0 ? match[2] : part.value);
+      const bi = blank++;
+      const value = esc((saved[id] || [])[bi] || '');
+      return '<input class="blank" data-id="' + id + '" data-bi="' + bi +
+        '" value="' + value + '" aria-label="第 ' + (bi + 1) + ' 空" autocomplete="off">';
+    }).join(' ').replace(/ +([,.;!?])/g, '$1');
+    return numbered
+      ? '<div class="readingSentence"><b>' + match[1] + '</b><div>' + content + '</div></div>'
+      : '<div class="passage readingCloze">' + content + '</div>';
+  }).join('');
+  const choices = optionGroups.map((options, i) =>
+    '<div class="readingChoiceGroup"><b>第 ' + (i + 1) + ' 空</b><div class="readingChoices">' +
+    options.map(option => '<button type="button" data-fill-index="' + i + '" data-fill-letter="' +
+      esc(option[0]) + '">' + esc(option) + '</button>').join('') + '</div></div>'
+  ).join('');
+  return '<div class="readingFill">' +
+    (instruction ? '<p class="readingInstruction">' + esc(instruction) + '</p>' : '') +
+    (bank.length ? '<div class="readingBank"><strong>备选词库</strong><div>' +
+      bank.map(word => '<span>' + esc(word) + '</span>').join('') + '</div></div>' : '') +
+    sentences + (choices ? '<div class="readingChoiceList"><strong>各空备选项</strong>' + choices + '</div>' : '') +
+    (note ? '<p class="readingNote">' + esc(note) + '</p>' : '') + '</div>';
+}
+
+function setupReadingFill() {
+  if (!document.getElementById('readingFillStyles')) {
+    const style = document.createElement('style');
+    style.id = 'readingFillStyles';
+    style.textContent = ".readingFill{line-height:1.75;margin:0 0 1.2rem}\n.readingFill .blank{width:clamp(104px,24vw,175px);max-width:100%;margin:.22em .2em;vertical-align:baseline}\n.readingInstruction{margin:0 0 1rem;font-size:.95rem;color:#425b68}\n.readingBank,.readingChoiceList{background:#f2f9f8;border:1px solid #d5e7e4;border-radius:12px;padding:.8rem 1rem;margin:0 0 1rem}\n.readingBank>strong,.readingChoiceList>strong{display:block;color:#196860;margin-bottom:.45rem}\n.readingBank>div,.readingChoices{display:flex;flex-wrap:wrap;gap:.45rem}\n.readingBank span,.readingChoices button{background:white;border:1px solid #cbdedb;border-radius:8px;padding:.22rem .6rem;color:#233f47;font:inherit;overflow-wrap:anywhere;max-width:100%}\n.readingChoices button{min-height:42px;cursor:pointer}\n.readingChoices button[aria-pressed=\"true\"]{background:#d9f0eb;border-color:#278478;color:#134e48}\n.readingSentence{display:grid;grid-template-columns:1.6rem minmax(0,1fr);gap:.55rem;padding:.6rem 0;border-bottom:1px solid #e7efed}\n.readingSentence>b,.readingChoiceGroup>b{color:#196860;font-size:.9rem}\n.readingFill .readingCloze{white-space:pre-line;line-height:1.8}\n.readingChoiceList{margin-top:.8rem}\n.readingChoiceGroup+.readingChoiceGroup{margin-top:.65rem}\n.readingNote{color:#485c65;font-size:.85rem;margin:.85rem 0 0}\n@media(max-width:520px){.readingBank,.readingChoiceList{padding:.65rem}.readingSentence{gap:.3rem}}";
+    document.head.append(style);
+  }
+  app.querySelectorAll('.readingChoiceList').forEach(list => {
+    const article = list.closest('article');
+    const inputs = Array.from(article.querySelectorAll('.blank'));
+    const buttons = Array.from(list.querySelectorAll('button[data-fill-index]'));
+    const refresh = () => buttons.forEach(button => {
+      const input = inputs[Number(button.dataset.fillIndex)];
+      button.setAttribute('aria-pressed', String(norm(input?.value) === norm(button.dataset.fillLetter)));
+    });
+    buttons.forEach(button => button.addEventListener('click', () => {
+      const input = inputs[Number(button.dataset.fillIndex)];
+      if (!input) return;
+      input.value = button.dataset.fillLetter;
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    }));
+    inputs.forEach(input => input.addEventListener('input', refresh));
+    refresh();
+  });
+}
+
+function reading(unit){setMobileNavLabel(`英语读写 · Unit ${unit}`);const u=QUIZ_DATA.find(x=>x.unit===unit);let html=`<div class="topline"><h1>英语读写 Unit ${unit}</h1><div class="progress unitProgress" id="unitProgress"></div></div>`;u.questions.forEach(q=>{const id=`r-${unit}-${q.number}`;html+=`<article class="question" id="${id}"><div class="qmeta"><b>Q${q.number}</b><span>${esc(q.type)}</span></div>`;if(q.wordBank?.length)html+=`<div class="wordBank">${q.wordBank.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;if(q.kind==='choice'){html+=`<div class="prompt">${esc(q.content[0]?.value)}</div>`+q.options.map((o,i)=>`<label class="option"><input type="radio" name="${id}" value="${esc(o)}" ${saved[id]===o?'checked':''} onchange="setAns('${id}',this.value)"><span>${String.fromCharCode(65+i)}. ${esc(o)}</span></label>`).join('');}else if(q.kind==='subjective'){html+=`<div class="prompt">${esc(q.content[0]?.value)}</div><textarea class="textarea" oninput="setAns('${id}',this.value)">${esc(saved[id]||'')}</textarea>`;}else{html+=readingFillHTML(q,id);}html+=`<button class="primary qsubmit" onclick="submitReadingQuestion(${unit},${q.number})">提交本题并对答案</button><div class="feedback" hidden></div></article>`;});html+=`<div class="actions"><button class="secondary" onclick="resetUnit('r-${unit}-')">清空本单元答案</button></div>`;app.innerHTML=html;document.querySelectorAll('.blank').forEach(el=>el.addEventListener('input',()=>{let a=saved[el.dataset.id]||[];a[+el.dataset.bi]=el.value;setAns(el.dataset.id,a);}));setupReadingFill();setupPager('reading',unit);}
 function submitReadingQuestion(unit,num){const q=QUIZ_DATA.find(x=>x.unit===unit).questions.find(x=>x.number===num),id=`r-${unit}-${num}`,box=document.getElementById(id),fb=box.querySelector('.feedback'),ans=saved[id];let ok=false,msg='';if(q.kind==='subjective'){msg=`<b>参考答案：</b>${esc(q.reference||'请自行核对')}`;box.classList.remove('wrong');box.classList.add('correct');fb.className='feedback';ok=true;}else if(q.kind==='choice'){ok=norm(ans)===norm(q.correct[0]);msg=ok?'回答正确':`你的答案：${esc(ans||'未作答')}<br>正确答案：${esc(q.correct[0]||'未提供')}`;box.classList.toggle('correct',ok);box.classList.toggle('wrong',!ok);fb.className='feedback '+(ok?'good':'bad');markChoiceOptions(box,q.correct[0],ans);}else{const arr=ans||[];ok=q.correct.every((x,i)=>norm(x)===norm(arr[i]));msg=ok?'全部填写正确':`正确答案：${q.correct.map((x,i)=>`${i+1}. ${esc(x)}`).join('； ')}`;box.classList.toggle('correct',ok);box.classList.toggle('wrong',!ok);fb.className='feedback '+(ok?'good':'bad');markBlankInputs(box,q.correct,arr);}setStatus(id,ok?'correct':'wrong');fb.innerHTML=msg+answerNextButton();fb.hidden=false;}
 function submitReading(unit){const u=QUIZ_DATA.find(x=>x.unit===unit);let total=0,got=0,missing=0;u.questions.forEach(q=>{const id=`r-${unit}-${q.number}`,box=document.getElementById(id),fb=box.querySelector('.feedback'),ans=saved[id];let ok=false;if(q.kind==='subjective'){fb.innerHTML=`<b>参考答案：</b>${esc(q.reference||'请自行核对')}`;fb.className='feedback';fb.hidden=false;return;}total++;if(q.kind==='choice'){if(!ans)missing++;ok=norm(ans)===norm(q.correct[0]);fb.innerHTML=ok?'回答正确':`正确答案：${esc(q.correct[0]||'未提供')}`;}else{const arr=ans||[];if(arr.length<q.correct.length||arr.some(x=>!x))missing++;ok=q.correct.every((x,i)=>norm(x)===norm(arr[i]));fb.innerHTML=ok?'全部填写正确':`正确答案：${q.correct.map((x,i)=>`${i+1}. ${esc(x)}`).join('； ')}`;}if(ok)got++;box.classList.toggle('correct',ok);box.classList.toggle('wrong',!ok);fb.className='feedback '+(ok?'good':'bad');fb.hidden=false;});if(missing&&!confirm(`还有 ${missing} 道客观题未完成，仍要提交吗？`))return;alert(`客观题得分：${got} / ${total}`);}
 function listeningId(unit,sidx,suffix=''){return sidx===0?`l-${unit}-fill`:`l-${unit}-s${sidx}${suffix?'-'+suffix:''}`;}
