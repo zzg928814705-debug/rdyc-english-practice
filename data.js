@@ -268,193 +268,23 @@ window.QUIZ_DATA = [
       },
       {
         "number": 6,
-        "type": "【补】Vocabulary B(Passage A)",
-        "kind": "blanks",
+        "type": "【补】Vocabulary A(Passage A)",
+        "kind": "choice",
         "content": [
           {
             "kind": "text",
-            "value": "A. Choose the best word or expression from the list given for each blank. Use each word or expression only once and make proper changes where necessary."
-          },
-          {
-            "kind": "text",
-            "value": "array"
-          },
-          {
-            "kind": "text",
-            "value": "serve as"
-          },
-          {
-            "kind": "text",
-            "value": "concern about"
-          },
-          {
-            "kind": "text",
-            "value": "push forward"
-          },
-          {
-            "kind": "text",
-            "value": "a batch of"
-          },
-          {
-            "kind": "text",
-            "value": "strive for"
-          },
-          {
-            "kind": "text",
-            "value": "teem with"
-          },
-          {
-            "kind": "text",
-            "value": "be determined to"
-          },
-          {
-            "kind": "text",
-            "value": "as scheduled"
-          },
-          {
-            "kind": "text",
-            "value": "take on"
-          },
-          {
-            "kind": "text",
-            "value": "1. As far as quality is concerned, we must not make do with what we have, but must constantly"
-          },
-          {
-            "kind": "blank",
-            "answer": "strive for"
-          },
-          {
-            "kind": "text",
-            "value": "excellence."
-          },
-          {
-            "kind": "text",
-            "value": "2. The factory has already phased out"
-          },
-          {
-            "kind": "blank",
-            "answer": "a batch of"
-          },
-          {
-            "kind": "text",
-            "value": "production equipment."
-          },
-          {
-            "kind": "text",
-            "value": "3. The image is then stored on the computer hard disk as a vast"
-          },
-          {
-            "kind": "blank",
-            "answer": "array"
-          },
-          {
-            "kind": "text",
-            "value": "of black or white dots."
-          },
-          {
-            "kind": "text",
-            "value": "4. Employees may face increasing pressure to"
-          },
-          {
-            "kind": "blank",
-            "answer": "take on"
-          },
-          {
-            "kind": "text",
-            "value": "more of their own medical costs in retirement."
-          },
-          {
-            "kind": "text",
-            "value": "5. The government should comprehensively"
-          },
-          {
-            "kind": "blank",
-            "answer": "push forward"
-          },
-          {
-            "kind": "text",
-            "value": "administration by law, and regulate law enforcement behavior."
-          },
-          {
-            "kind": "text",
-            "value": "6. In a way, I’m glad you made that mistake, for it will"
-          },
-          {
-            "kind": "blank",
-            "answer": "serve as"
-          },
-          {
-            "kind": "text",
-            "value": "a warning to you."
-          },
-          {
-            "kind": "text",
-            "value": "7. In Beijing, either the cafe-lined Sanlitun or the cultural alley Nanluo Guxiang"
-          },
-          {
-            "kind": "blank",
-            "answer": "teems with"
-          },
-          {
-            "kind": "text",
-            "value": "tourists home and abroad."
-          },
-          {
-            "kind": "text",
-            "value": "8. The participants attended the departmental training sessions"
-          },
-          {
-            "kind": "blank",
-            "answer": "as scheduled"
-          },
-          {
-            "kind": "text",
-            "value": "to improve skills and knowledge."
-          },
-          {
-            "kind": "text",
-            "value": "9. More people are becoming"
-          },
-          {
-            "kind": "blank",
-            "answer": "concerned about"
-          },
-          {
-            "kind": "text",
-            "value": "the climate change and protection of our natural environment."
-          },
-          {
-            "kind": "text",
-            "value": "10. Chandra"
-          },
-          {
-            "kind": "blank",
-            "answer": "was determined to"
-          },
-          {
-            "kind": "text",
-            "value": "become a doctor and her persistence paid off."
-          },
-          {
-            "kind": "text",
-            "value": "（注意：填空时不要有多余空格；请用英文输入法在空格中填写相应单词或词组）"
+            "value": "Achieving the first image of the black hole suggests that we are on the __________ of a new era in astronomy."
           }
         ],
-        "wordBank": [],
-        "options": [],
-        "correct": [
-          "strive for",
-          "a batch of",
-          "array",
-          "take on",
-          "push forward",
-          "serve as",
-          "teems with is teeming with teems with/is teeming with",
-          "as scheduled",
-          "concerned about",
-          "was determined to"
+        "options": [
+          "threshold",
+          "doorway",
+          "utilization",
+          "restriction"
         ],
-        "reference": ""
+        "correct": [
+          "threshold"
+        ]
       },
       {
         "number": 7,
@@ -891,7 +721,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "B. Put the following paragraph into English."
+            "value": "B. Put the following paragraph into English.\n\n习近平总书记站在人类历史演进的高度，把握时代风云，对当前的国际形势作出了一个重要论断，那就是：“我们面对的是百年未有之大变局。”在这个百年变局中，中国当然也会遇到各种新的挑战和新的风险。然而，中国外交就像一艘在大海中航行的巨轮，不为任何迷雾所惑，不被一切风浪所阻，稳健而又坚定地沿着自己确定的方向劈波斩浪、砥砺前行。"
           }
         ],
         "wordBank": [],
@@ -1801,7 +1631,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "Put the following paragraphs into English."
+            "value": "Put the following paragraphs into English.\n\n语言能力和薪水多少有关系吗？双语能力对收入和就业的重大影响力，也许会让你感到吃惊。\n\n你不信？让我们看一下数据。《经济学人》的数据表明：懂超过一门语言的员工一生可以多赚 67 000 美元，而且这只是一个保守数据；按较高水平估计，拥有双语能力的人可以因为他们的语言能力多获得 128 000 美元。这意味着单语者可能会错过相当于一栋新房子或一辆豪华车的钱。"
           }
         ],
         "wordBank": [],
@@ -3281,7 +3111,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "B. Put the following paragraph into English."
+            "value": "B. Put the following paragraph into English.\n\n中国历来主张各国人民有权选择符合自身国情的发展道路。世界上没有哪一个国家和民族能够通过亦步亦趋、走别人的道路来实现自己的发展振兴，也没有一条一成不变的道路可以引导所有国家和民族实现发展振兴。中国要以自己的实践证明，国强未必称霸(hegemony)。这首先是中国五千年历史文化传统决定的，秉持的是天下大同、天下为公的理念，不赞同你输我赢、零和博弈的思维。中国在国际关系中坚持平等互利，愿与各国一道加强相互了解，开展互利合作，共同构建人类命运共同体。"
           }
         ],
         "wordBank": [],
@@ -3552,7 +3382,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "B. Put the following paragraph into English."
+            "value": "B. Put the following paragraph into English.\n\n一条广为流传的推文称，美国国家航空航天局 (NASA) 表示，由于地球的引力，只有在本周一，扫帚 (broom) 才能立起来。我们找不到任何来自美国国家航空航天局的消息来支持这条推文。但就像互联网上的许多东西一样，人们都在跟风。但事实是，今天，明天和后天，以及之后的每一天，你都可以让扫帚立起来。这与某一天的地球引力无关。相反， 这事儿与平衡有关。扫帚的重心很低，位于下方的扫帚毛 (bristle) 上。也就是说，如果你能把扫帚毛像三脚架 (tripod) 一样立好，你的扫帚在一年中的任何一天都能立起来。"
           }
         ],
         "wordBank": [],
@@ -4744,7 +4574,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "B. Put the following paragraph into English."
+            "value": "B. Put the following paragraph into English.\n\n创建公司之初，每一位企业家都怀揣着一个清晰的成功梦想。你会创造一个优越的环境，招募最能干的人。你们会齐心协力，研发出令客户满意的产品，让这个世界更美好。为了实现梦想，辛苦工作了无数个日夜，你却发现，事情并没有按计划进行。你的产品出现了难以解决的问题，市场和你想象的大不相同，你的员工正失去信心，有些人已经辞职。资金越来越少。究竟哪里出了问题？"
           }
         ],
         "wordBank": [],
@@ -5130,7 +4960,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "B. Put the following paragraph into English."
+            "value": "B. Put the following paragraph into English.\n\n核能的利用给人类发展带来了新的动力，人类必须应对好各种核安全挑战，维护好核材料和核设施安全。中国一向把核安全工作放在和平利用核能事业的首要位置，发展核能事业 50 多年来，中国保持了良好的核安全记录。中国将增强自身核安全能力，构建国际核安全体系，支持核安全国际合作，维护地区和世界的和平稳定。"
           }
         ],
         "wordBank": [],
@@ -6033,7 +5863,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "B. Put the following paragraphs into English."
+            "value": "B. Put the following paragraphs into English.\n\n有数据显示，中国在公共和私人领域共安装了 1.76 亿个监控摄像头，并预计三年内 中国安装摄像头的数量会增加到 6.26 亿个。这些监控摄像头就像一只只眼睛，守护着包括交通出行、校园社区、工地建筑等领域的安全。\n\n与此同时，基于视频监控的案件调查也大大增加，随着视频监控系统建设数量与布局不断扩大，破案率随之大幅提升，视频监控在公共安全中占据越来越重要的地位，相关技术也在不断发展。\n\n目前国内视频监控市场仍在高速发展，随着监控市场的壮大、监控企业数量的递增， 我们相信在不久的未来智能视频监控将会成为守护社会安全的“眼睛”。"
           }
         ],
         "wordBank": [],
@@ -6110,4 +5940,3 @@ window.QUIZ_DATA = [
     ]
   }
 ];
-
