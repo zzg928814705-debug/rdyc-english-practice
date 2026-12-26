@@ -576,27 +576,34 @@ window.QUIZ_DATA = [
       },
       {
         "number": 15,
-        "type": "Translation(Passage A)",
-        "kind": "subjective",
-        "content": [
-          {
-            "kind": "text",
-            "value": "B. Put the following paragraph into English.\n\n习近平总书记站在人类历史演进的高度，把握时代风云，对当前的国际形势作出了一个重要论断，那就是：“我们面对的是百年未有之大变局。”在这个百年变局中，中国当然也会遇到各种新的挑战和新的风险。然而，中国外交就像一艘在大海中航行的巨轮，不为任何迷雾所惑，不被一切风浪所阻，稳健而又坚定地沿着自己确定的方向劈波斩浪、砥砺前行。"
-          }
-        ],
-        "wordBank": [],
-        "options": [],
-        "correct": [],
-        "reference": "With his keen understanding of the evolution of history and firm grasp of the trend of the times, General Secretary Xi Jinping made this key judgment about the current international situation: “Our world is experiencing profound changes unseen in a century.” Amid these once- in-a-century changes, China has naturally encountered new challenges and risks. Yet the Chinese diplomacy, like a giant vessel navigating the sea, has neither lost direction in the mist, nor been deterred by winds and storms. Instead, it has kept cleaving waves and forging ahead, resolute and steadfast, toward its intended destination."
-      },
-      {
-        "number": 16,
-        "type": "【补】Vocabulary A(Passage A) ( 单选题)",
+        "type": "【补】Vocabulary A(Passage A)",
         "kind": "choice",
         "content": [
           {
             "kind": "text",
-            "value": "8. The discussion in this section is not intended to be an all- __________review of the subject."
+            "value": "9. Being even __________ overweight increases your risk of developing high blood pressure."
+          }
+        ],
+        "wordBank": [],
+        "options": [
+          "inclusively",
+          "expansively",
+          "moderately",
+          "extensively"
+        ],
+        "correct": [
+          "moderately"
+        ],
+        "reference": ""
+      },
+      {
+        "number": 16,
+        "type": "【补】Vocabulary A(Passage A)",
+        "kind": "choice",
+        "content": [
+          {
+            "kind": "text",
+            "value": "8. The discussion in this section is not intended to be an all-__________ review of the subject."
           }
         ],
         "wordBank": [],
@@ -613,23 +620,23 @@ window.QUIZ_DATA = [
       },
       {
         "number": 17,
-        "type": "【补】Vocabulary A(Passage A) ( 单选题)",
+        "type": "【补】Vocabulary A(Passage A)",
         "kind": "choice",
         "content": [
           {
             "kind": "text",
-            "value": "8. The discussion in this section is not intended to be an all- __________review of the subject."
+            "value": "2. New systems must maximize the role of __________ mechanisms and emphasize the use of renewable resources."
           }
         ],
         "wordBank": [],
         "options": [
-          "negative",
-          "positive",
-          "exclusive",
-          "inclusive"
+          "environmental",
+          "economical",
+          "ecological",
+          "psychological"
         ],
         "correct": [
-          "inclusive"
+          "ecological"
         ],
         "reference": ""
       },
@@ -2191,193 +2198,18 @@ window.QUIZ_DATA = [
       },
       {
         "number": 18,
-        "type": "【补】Vocabulary B(Passage A)",
-        "kind": "blanks",
+        "type": "Translation(Passage A)",
+        "kind": "subjective",
         "content": [
           {
             "kind": "text",
-            "value": "B. Choose the best word or expression from the list given for each blank. Use each word or expression only once and make proper changes where necessary."
-          },
-          {
-            "kind": "text",
-            "value": "deliberate"
-          },
-          {
-            "kind": "text",
-            "value": "maintain"
-          },
-          {
-            "kind": "text",
-            "value": "refer to"
-          },
-          {
-            "kind": "text",
-            "value": "elucidate"
-          },
-          {
-            "kind": "text",
-            "value": "stimulate"
-          },
-          {
-            "kind": "text",
-            "value": "associate with"
-          },
-          {
-            "kind": "text",
-            "value": "ensue from"
-          },
-          {
-            "kind": "text",
-            "value": "propound"
-          },
-          {
-            "kind": "text",
-            "value": "parallel between"
-          },
-          {
-            "kind": "text",
-            "value": "exceptional"
-          },
-          {
-            "kind": "text",
-            "value": "1. Information warfare which aims to gain information superiority"
-          },
-          {
-            "kind": "blank",
-            "answer": "ensues from"
-          },
-          {
-            "kind": "text",
-            "value": "the development of information technology, in this process, it must ensure its information security."
-          },
-          {
-            "kind": "text",
-            "value": "2. Are there any benchmarks which we can"
-          },
-          {
-            "kind": "blank",
-            "answer": "refer to"
-          },
-          {
-            "kind": "text",
-            "value": ", to transcend the limitations of knowledge and discover if there is something sacred that is beyond all human thoughts and belief?"
-          },
-          {
-            "kind": "text",
-            "value": "3. Myopia (short-sightedness) can be the result of an"
-          },
-          {
-            "kind": "blank",
-            "answer": "exceptionally"
-          },
-          {
-            "kind": "text",
-            "value": "thick eyeball or the distortion of the lens of the eyes."
-          },
-          {
-            "kind": "text",
-            "value": "4. I think she hurt my feelings"
-          },
-          {
-            "kind": "blank",
-            "answer": "deliberately"
-          },
-          {
-            "kind": "text",
-            "value": "rather than by accident as she claimed."
-          },
-          {
-            "kind": "text",
-            "value": "5. Narcissists were more enthusiastic, witty, and charming—all these traits, according to previous research, are"
-          },
-          {
-            "kind": "blank",
-            "answer": "associated with"
-          },
-          {
-            "kind": "text",
-            "value": "creativity."
-          },
-          {
-            "kind": "text",
-            "value": "6. When"
-          },
-          {
-            "kind": "blank",
-            "answer": "stimulated"
-          },
-          {
-            "kind": "text",
-            "value": ", the sympathetic branch leading to the muscles in the heart cause the heart to beat more rapidly and vigorously."
-          },
-          {
-            "kind": "text",
-            "value": "7. The scientist"
-          },
-          {
-            "kind": "blank",
-            "answer": "maintained"
-          },
-          {
-            "kind": "text",
-            "value": "that any hypothesis must explain what has already been discovered and must be constantly confirmed by future findings."
-          },
-          {
-            "kind": "text",
-            "value": "8. And this paper will endeavor to"
-          },
-          {
-            "kind": "blank",
-            "answer": "propound"
-          },
-          {
-            "kind": "text",
-            "value": "some solutions after analyzing these problems."
-          },
-          {
-            "kind": "text",
-            "value": "9. These results provided further scientific basis to"
-          },
-          {
-            "kind": "blank",
-            "answer": "elucidate"
-          },
-          {
-            "kind": "text",
-            "value": "the mechanism of zinc action on bone growth and development."
-          },
-          {
-            "kind": "text",
-            "value": "10. As the result of new research unfold,"
-          },
-          {
-            "kind": "blank",
-            "answer": "parallels between"
-          },
-          {
-            "kind": "text",
-            "value": "birdsong and our own speech behavior become more and more intriguing."
-          },
-          {
-            "kind": "text",
-            "value": "（注意：填空时不要有多余空格；请用英文输入法在空格中填写相应单词或词组）"
+            "value": "B. Put the following paragraph into English.\n\n研究表明自闭症是由一系列遗传和环境因素引起的。由于自闭症的程度不同，人们通常把它称为“自闭症谱系”，它可以以无数不同的方式影响人们的生活。患有严重自闭症的人可能会有严重的学习困难，可能会发现很难获得基本技能而需要终生的专业支持，但另外一些患有阿斯伯格综合征的自闭症患者可能非常聪明，并能成功地完成工作。"
           }
         ],
         "wordBank": [],
         "options": [],
-        "correct": [
-          "ensues from",
-          "refer to",
-          "exceptionally",
-          "deliberately",
-          "associated with",
-          "stimulated",
-          "maintains",
-          "propound",
-          "elucidate",
-          "parallels between"
-        ],
-        "reference": ""
+        "correct": [],
+        "reference": "Research suggests autism is caused by a range of factors, genetic or environmental. As there are different degrees of autism, people commonly refer to the “autistic spectrum” and it can impact people’s lives in a myriad of different ways. A person with severe autism may have significant learning difficulties or find it hard to acquire basic skills and need a lifetime of specialist support, while others with the form of autism known as Asperger’s Syndrome may be highly intelligent and able to perform a job successfully."
       },
       {
         "number": 19,
