@@ -333,18 +333,25 @@ window.QUIZ_DATA = [
       },
       {
         "number": 10,
-        "type": "Translation(Passage A)",
-        "kind": "subjective",
+        "type": "【补】Vocabulary A(Passage A)",
+        "kind": "choice",
         "content": [
           {
             "kind": "text",
-            "value": "4. Our lunar probe Chang’e-4, for the first time in human history, landed on the far side of the moon; the Long March-5 Y3 rocket was successfully launched; the Xuelong 2 icebreaker set sail on its maiden voyage for the Antarctic; the construction of the global network of the Beidou Navigation Satellite System is sprinting towards the finish line; the commercial application of 5G technology is accelerating; the Beijing Daxing International Airport “phoenix spreads its wings”… all these achievements are the result of the efforts and sweat of those who strive in the new era, and they demonstrate the extraordinary Chinese splendor and Chinese strength."
+            "value": "6. If young people do not work hard, the gap between __________ and reality will continue to widen with each passing year."
           }
         ],
         "wordBank": [],
-        "options": [],
-        "correct": [],
-        "reference": "嫦娥四号在人类历史上第一次登陆月球背面，长征五号遥三运载火箭成功发射，雪龙 2 号首航南极，北斗导航全球组网进入冲刺期，5G 商用加速推出，北京大兴国际机场“凤凰展翅”……这些成就凝结着新时代奋斗者的心血和汗水，彰显了不同凡响的中国风采、中国力量。"
+        "options": [
+          "aspiration",
+          "evaporation",
+          "expiration",
+          "alleviation"
+        ],
+        "correct": [
+          "aspiration"
+        ],
+        "reference": ""
       },
       {
         "number": 11,
@@ -554,165 +561,18 @@ window.QUIZ_DATA = [
       },
       {
         "number": 14,
-        "type": "【补】Cloze(Passage A)",
-        "kind": "blanks",
+        "type": "Translation(Passage A)",
+        "kind": "subjective",
         "content": [
           {
             "kind": "text",
-            "value": "There are ten blanks in the following passage. Read the passage carefully and choose the right word or phrase from the list given below for each of the blanks. Change the form if necessary."
-          },
-          {
-            "kind": "text",
-            "value": "convergence"
-          },
-          {
-            "kind": "text",
-            "value": "pursue"
-          },
-          {
-            "kind": "text",
-            "value": "prosperity"
-          },
-          {
-            "kind": "text",
-            "value": "jointly"
-          },
-          {
-            "kind": "text",
-            "value": "in pursuit of"
-          },
-          {
-            "kind": "text",
-            "value": "accompany"
-          },
-          {
-            "kind": "text",
-            "value": "holistic"
-          },
-          {
-            "kind": "text",
-            "value": "underlie"
-          },
-          {
-            "kind": "text",
-            "value": "underpin"
-          },
-          {
-            "kind": "text",
-            "value": "on the basis of"
-          },
-          {
-            "kind": "text",
-            "value": "The idea of building a community with a shared future was first discussed in a report to the 18th CPC National Congress in 2012. It was seen as contributing to China’s engagement with the rest of the world (1)"
-          },
-          {
-            "kind": "blank",
-            "answer": "in pursuit of"
-          },
-          {
-            "kind": "text",
-            "value": "win-win results. This idea has since become a core element of China’s foreign policy. It also (2)"
-          },
-          {
-            "kind": "blank",
-            "answer": "underpinned"
-          },
-          {
-            "kind": "text",
-            "value": "the launch of the Belt and Road Initiative. The concept of a community with a shared future emphasizes the virtue of (3)"
-          },
-          {
-            "kind": "blank",
-            "answer": "holistic"
-          },
-          {
-            "kind": "text",
-            "value": "thinking, cosmopolitan ideals, and the pursuit of lasting peace and shared (4)"
-          },
-          {
-            "kind": "blank",
-            "answer": "prosperity"
-          },
-          {
-            "kind": "text",
-            "value": "."
-          },
-          {
-            "kind": "text",
-            "value": "The destiny of a country should be in the hands of its people, and the future of the world must be shaped (5)"
-          },
-          {
-            "kind": "blank",
-            "answer": "jointly"
-          },
-          {
-            "kind": "text",
-            "value": "by the peoples of the world. A country’s national interests are to be (6)"
-          },
-          {
-            "kind": "blank",
-            "answer": "pursued"
-          },
-          {
-            "kind": "text",
-            "value": "with other countries’ interests in mind. The implementation of any national development strategy should be (7)"
-          },
-          {
-            "kind": "blank",
-            "answer": "accompanied"
-          },
-          {
-            "kind": "text",
-            "value": "by careful consideration of the development needs of others. (8)"
-          },
-          {
-            "kind": "blank",
-            "answer": "underlying"
-          },
-          {
-            "kind": "text",
-            "value": "the Belt and Road Initiative is the understanding that we all share one world."
-          },
-          {
-            "kind": "text",
-            "value": "Under the Belt and Road Initiative, a community with a shared future can be built only(9)"
-          },
-          {
-            "kind": "blank",
-            "answer": "on the basis of"
-          },
-          {
-            "kind": "text",
-            "value": "shared interests and responsibilities. Sustained efforts should thus be made to expand our cooperation in the fields of trade and investment, where (10)"
-          },
-          {
-            "kind": "blank",
-            "answer": "convergence"
-          },
-          {
-            "kind": "text",
-            "value": "of interests occurs, and to transform economic complementarity into new drivers of development."
-          },
-          {
-            "kind": "text",
-            "value": "（注意：填空时不要有多余空格；请用英文输入法在空格中填写相应的单词或词组）"
+            "value": "B. Put the following paragraph into English.\n\n习近平总书记站在人类历史演进的高度，把握时代风云，对当前的国际形势作出了一个重要论断，那就是：“我们面对的是百年未有之大变局。”在这个百年变局中，中国当然也会遇到各种新的挑战和新的风险。然而，中国外交就像一艘在大海中航行的巨轮，不为任何迷雾所惑，不被一切风浪所阻，稳健而又坚定地沿着自己确定的方向劈波斩浪、砥砺前行。"
           }
         ],
         "wordBank": [],
         "options": [],
-        "correct": [
-          "in pursuit of",
-          "underpins",
-          "holistic",
-          "prosperity",
-          "jointly",
-          "pursued",
-          "accompanied",
-          "Underlying",
-          "on the basis of",
-          "convergence"
-        ],
-        "reference": ""
+        "correct": [],
+        "reference": "With his keen understanding of the evolution of history and firm grasp of the trend of the times, General Secretary Xi Jinping made this key judgment about the current international situation: “Our world is experiencing profound changes unseen in a century.” Amid these once- in-a-century changes, China has naturally encountered new challenges and risks. Yet the Chinese diplomacy, like a giant vessel navigating the sea, has neither lost direction in the mist, nor been deterred by winds and storms. Instead, it has kept cleaving waves and forging ahead, resolute and steadfast, toward its intended destination."
       },
       {
         "number": 15,
