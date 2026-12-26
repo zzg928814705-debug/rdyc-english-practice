@@ -185,12 +185,17 @@ window.QUIZ_DATA = [
           "take on",
           "push forward",
           "serve as",
-          "teems with is teeming with teems with/is teeming with",
+          "teems with",
           "as scheduled",
           "concerned about",
           "was determined to"
         ],
-        "reference": ""
+        "reference": "",
+        "accepted": {
+          "6": [
+            "is teeming with"
+          ]
+        }
       },
       {
         "number": 2,
@@ -273,7 +278,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "Achieving the first image of the black hole suggests that we are on the __________ of a new era in astronomy."
+            "value": "3. Achieving the first image of the black hole suggests that we are on the __________ of a new era in astronomy."
           }
         ],
         "options": [
@@ -647,28 +652,6 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "2. New systems must maximize the role of __________mechanisms and emphasize the use of renewable resources."
-          }
-        ],
-        "wordBank": [],
-        "options": [
-          "environmental",
-          "economical",
-          "ecological",
-          "psychological"
-        ],
-        "correct": [
-          "ecological"
-        ],
-        "reference": ""
-      },
-      {
-        "number": 19,
-        "type": "【补】Vocabulary A(Passage A) ( 单选题)",
-        "kind": "choice",
-        "content": [
-          {
-            "kind": "text",
             "value": "1. If such materials became generally available to the optics industry, the payoffs from such a __________would be enormous."
           }
         ],
@@ -683,6 +666,21 @@ window.QUIZ_DATA = [
           "breakthrough"
         ],
         "reference": ""
+      },
+      {
+        "number": 19,
+        "type": "Translation(Passage A)",
+        "kind": "subjective",
+        "content": [
+          {
+            "kind": "text",
+            "value": "1. Thanks to our steady pursuit of high-quality development, China’s GDP is expected to edge close to 100 trillion yuan with per capita figure reaching the level of 10,000 US dollars."
+          }
+        ],
+        "wordBank": [],
+        "options": [],
+        "correct": [],
+        "reference": "由于高质量发展平稳推进，中国的国内生产总值预计将接近 100 万亿元人民币、人均将迈上 1 万美元的台阶。"
       }
     ]
   },
@@ -2671,7 +2669,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "10. He spoke"
+            "value": "10. He spoke eloquently with the self-effacing humor that has endeared him to the American press."
           }
         ],
         "wordBank": [],
@@ -2684,7 +2682,8 @@ window.QUIZ_DATA = [
         "correct": [
           "expressively"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "eloquently"
       },
       {
         "number": 8,
@@ -2693,7 +2692,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "6. Things would never change if people weren’t prepared to"
+            "value": "6. Things would never change if people weren’t prepared to experiment with new teaching methods."
           }
         ],
         "wordBank": [],
@@ -2706,7 +2705,8 @@ window.QUIZ_DATA = [
         "correct": [
           "endeavor"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "experiment with"
       },
       {
         "number": 9,
@@ -2715,7 +2715,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "5. We"
+            "value": "5. We eliminated the possibility that it could have been an accident because it was so well timed."
           }
         ],
         "wordBank": [],
@@ -2728,7 +2728,8 @@ window.QUIZ_DATA = [
         "correct": [
           "removed"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "eliminated"
       },
       {
         "number": 10,
@@ -2737,7 +2738,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "7. The national interest is more important than the"
+            "value": "7. The national interest is more important than the sectional and personal interests of individual politicians."
           }
         ],
         "wordBank": [],
@@ -2750,7 +2751,8 @@ window.QUIZ_DATA = [
         "correct": [
           "factional"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "sectional"
       },
       {
         "number": 11,
@@ -2759,7 +2761,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "9."
+            "value": "9. Desirous of knowing something about the operations, I stood and watched the spectacle with great interest."
           }
         ],
         "wordBank": [],
@@ -2772,7 +2774,8 @@ window.QUIZ_DATA = [
         "correct": [
           "Desperate for"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "Desirous of"
       },
       {
         "number": 12,
@@ -2781,7 +2784,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "8. Despite differences in background and outlook, their partnership was based on"
+            "value": "8. Despite differences in background and outlook, their partnership was based on mutual respect, trust and understanding."
           }
         ],
         "wordBank": [],
@@ -2794,7 +2797,8 @@ window.QUIZ_DATA = [
         "correct": [
           "reciprocal"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "mutual"
       },
       {
         "number": 13,
@@ -2818,7 +2822,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "2. For many women, the"
+            "value": "2. For many women, the harrowing prospect of giving evidence in a rape case can be too much to bear."
           }
         ],
         "wordBank": [],
@@ -2831,7 +2835,8 @@ window.QUIZ_DATA = [
         "correct": [
           "upsetting"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "harrowing"
       },
       {
         "number": 15,
@@ -2840,7 +2845,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "1. Upon hearing these critical remarks, he was in a complete state of"
+            "value": "1. Upon hearing these critical remarks, he was in a complete state of bewilderment and did not know what to do next."
           }
         ],
         "wordBank": [],
@@ -2853,7 +2858,8 @@ window.QUIZ_DATA = [
         "correct": [
           "perplexity"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "bewilderment"
       },
       {
         "number": 16,
@@ -2877,7 +2883,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "4. He said that people are too obsessed with"
+            "value": "4. He said that people are too obsessed with utopian visions that will never come, instead of thinking of the quality of life now."
           }
         ],
         "wordBank": [],
@@ -2890,7 +2896,8 @@ window.QUIZ_DATA = [
         "correct": [
           "unrealistic"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "utopian"
       },
       {
         "number": 18,
@@ -2899,7 +2906,7 @@ window.QUIZ_DATA = [
         "content": [
           {
             "kind": "text",
-            "value": "3. The company’s disappointing sales figures are an"
+            "value": "3. The company’s disappointing sales figures are an ominous sign of worse thing to come."
           }
         ],
         "wordBank": [],
@@ -2912,7 +2919,8 @@ window.QUIZ_DATA = [
         "correct": [
           "threatening"
         ],
-        "reference": ""
+        "reference": "",
+        "emphasis": "ominous"
       }
     ]
   },
