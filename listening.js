@@ -350,6 +350,124 @@ window.LISTENING_DATA = [
             },
             "correct": "B"
           }
+        ],
+        "navigationTitle": "Academic Listening 2（原练习）"
+      },
+      {
+        "type": "choice",
+        "title": "Academic Listening 2（老师 PDF） · VR and AR",
+        "storageIndex": 4,
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "What is the main purpose of McGraw’s talk?",
+            "options": {
+              "A": "To promote new VR products.",
+              "B": "To explain VR and AR and their uses.",
+              "C": "To discuss the history of computer games.",
+              "D": "To compare different digital devices."
+            },
+            "correct": "B"
+          },
+          {
+            "number": 2,
+            "prompt": "What do VR and AR have in common?",
+            "options": {
+              "A": "They both use special headsets.",
+              "B": "They are mainly used for entertainment.",
+              "C": "They change the way we see the world.",
+              "D": "They create completely artificial environments."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 3,
+            "prompt": "What does augmented reality do?",
+            "options": {
+              "A": "It adds digital content to the real world.",
+              "B": "It takes users into a simulated world.",
+              "C": "It blocks out the user’s surroundings.",
+              "D": "It copies the real world in 3D."
+            },
+            "correct": "A"
+          },
+          {
+            "number": 4,
+            "prompt": "What is a key feature of virtual reality?",
+            "options": {
+              "A": "It works mainly through smartphones.",
+              "B": "It keeps the real world visible.",
+              "C": "It adds images to real surroundings.",
+              "D": "It creates a fully simulated environment."
+            },
+            "correct": "D"
+          },
+          {
+            "number": 5,
+            "prompt": "Why are flight simulators useful to pilots?",
+            "options": {
+              "A": "They make flying less expensive for airlines.",
+              "B": "They allow pilots to practice safely.",
+              "C": "They replace real flight training.",
+              "D": "They help pilots avoid bad weather."
+            },
+            "correct": "B"
+          },
+          {
+            "number": 6,
+            "prompt": "How is AR used in medical education?",
+            "options": {
+              "A": "To treat patients with serious illnesses.",
+              "B": "To train surgeons for difficult operations.",
+              "C": "To show bones and muscles on a 3D body.",
+              "D": "To create artificial patients for students."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 7,
+            "prompt": "Why can VR help treat phobias?",
+            "options": {
+              "A": "It makes treatment more enjoyable.",
+              "B": "It identifies the causes of people’s fears.",
+              "C": "It removes frightening objects from reality.",
+              "D": "It provides controlled exposure to feared things."
+            },
+            "correct": "D"
+          },
+          {
+            "number": 8,
+            "prompt": "What does McGraw suggest about future uses of AR?",
+            "options": {
+              "A": "They may become part of everyday life.",
+              "B": "They will focus mainly on fashion.",
+              "C": "They will replace traditional shopping.",
+              "D": "They will be limited to professional fields."
+            },
+            "correct": "A"
+          },
+          {
+            "number": 9,
+            "prompt": "What can haptic feedback add to VR?",
+            "options": {
+              "A": "More realistic sounds.",
+              "B": "Better visual effects.",
+              "C": "A sense of touch.",
+              "D": "Faster interaction."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 10,
+            "prompt": "What does McGraw predict about VR and AR?",
+            "options": {
+              "A": "VR will eventually replace AR.",
+              "B": "They will be used mainly for entertainment.",
+              "C": "They will develop in completely different directions.",
+              "D": "They will eventually create a blended experience."
+            },
+            "correct": "D"
+          }
         ]
       },
       {
@@ -386,7 +504,8 @@ window.LISTENING_DATA = [
             "statement": "The symmetrical design of the baroque style represents the harmony between nature and human beings.",
             "correct": "False"
           }
-        ]
+        ],
+        "storageIndex": 3
       }
     ]
   },
