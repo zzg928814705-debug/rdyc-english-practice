@@ -278,6 +278,57 @@ window.LISTENING_DATA = [
       },
       {
         "type": "choice",
+        "title": "Academic Listening 1（Task 2） · Principles of good design",
+        "storageIndex": 5,
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "What can we infer about the Braun calculator?",
+            "options": {
+              "A": "It is complicated.",
+              "B": "It has unnecessary features.",
+              "C": "It has a simple design.",
+              "D": "It is no longer in production."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 2,
+            "prompt": "What can we infer about Don Norman?",
+            "options": {
+              "A": "He thinks designers can ignore the users of their products.",
+              "B": "He thinks doors are usually badly designed.",
+              "C": "He is interested in everyday items being simple to use.",
+              "D": "He thinks products should clearly state how they should be used."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 3,
+            "prompt": "What was Marta’s kitchen jug designed to be most useful for?",
+            "options": {
+              "A": "Preserving food.",
+              "B": "Mixing powder.",
+              "C": "Measuring hot liquids.",
+              "D": "Boiling water."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 4,
+            "prompt": "What can we infer about Marta?",
+            "options": {
+              "A": "She is a fast learner.",
+              "B": "She admires her father’s understanding of technology.",
+              "C": "She is lazy.",
+              "D": "She lives in a university dormitory."
+            },
+            "correct": "C"
+          }
+        ]
+      },
+      {
+        "type": "choice",
         "title": "Academic Listening 2 · AR and VR",
         "questions": [
           {
@@ -351,7 +402,8 @@ window.LISTENING_DATA = [
             "correct": "B"
           }
         ],
-        "navigationTitle": "Academic Listening 2（原练习）"
+        "navigationTitle": "Academic Listening 2（原练习）",
+        "storageIndex": 2
       },
       {
         "type": "choice",
@@ -516,7 +568,7 @@ window.LISTENING_DATA = [
       {
         "type": "fill",
         "title": "Warming Up · Fill in the blanks",
-        "passage": "1\n\nMedical issues for the 21st century\nAdvancesinmoderntechnologyhavebroughtmuch(1) [[1]] .Yet,\nalong with the benefits, there are some health (2) [[2]] . Take hearing loss\nfor example. Some teenagers like to wear headphones for long periods of time and\nlisten to music at a high (3) [[3]] . This might lead to hearing loss, a\nconditionthatcommonlyaffectstheelderlybefore.\n\nObesity is another health threat. Due to the use of computers, most people sit\nlonger than (4) [[4]] generations. This means they have far less\nopportunityfor(5) [[5]] thaninthepast.Asonestudyfound,\npeoplewhoworkover40hoursaweekareabout8%morelikelytobeobese.\n\nOf course, some health risks relate to smartphones. The smartphone has become\nsucha(6) [[6]] thatmanyofuscannot imaginelivingwithoutit. People\nspend an estimated 3.5 hours a day looking at their phones – something that can lead\nto back and neck pain. Smartphones may also cause stomach pain. A 2011 study\nfoundthat16%ofsmartphonesare(7) [[7]] withE.coli,atypeof\n(8) [[8]] that can result in stomach pain. In addition to physical risks,\npsychologicalproblemsmayemergewhenpeoplebecomeoverly\n(9) [[9]] their phones. Constantly checking social media may\ncausestress, and people mayfeel (10) [[10]] when unable to access\ntheirmobilephones.\n\nNowthatyouknowthehealthrisksrelatedtomoderntechnology,trytouseyour\nelectronicdevices(11) [[11]] .Don’tletthemtakeoveryourlifeand\n(12) [[12]] yourphysicalandpsychologicalhealth.",
+        "passage": "Medical issues for the 21st century\nAdvances in modern technology have brought much (1) [[1]]. Yet, along with the benefits, there are some health (2) [[2]]. Take hearing loss for example. Some teenagers like to wear headphones for long periods of time and listen to music at a high (3) [[3]]. This might lead to hearing loss, a condition that commonly affects the elderly before.\n\nObesity is another health threat. Due to the use of computers, most people sit longer than (4) [[4]] generations. This means they have far less opportunity for (5) [[5]] than in the past. As one study found, people who work over 40 hours a week are about 8% more likely to be obese.\n\nOf course, some health risks relate to smartphones. The smartphone has become such a (6) [[6]] that many of us cannot imagine living without it. People spend an estimated 3.5 hours a day looking at their phones – something that can lead to back and neck pain. Smartphones may also cause stomach pain. A 2011 study found that 16% of smartphones are (7) [[7]] with E. coli, a type of (8) [[8]] that can result in stomach pain. In addition to physical risks, psychological problems may emerge when people become overly (9) [[9]] their phones. Constantly checking social media may cause stress, and people may feel (10) [[10]] when unable to access their mobile phones.\n\nNow that you know the health risks related to modern technology, try to use your electronic devices (11) [[11]]. Don’t let them take over your life and (12) [[12]] your physical and psychological health.",
         "answers": [
           "convenience",
           "concerns",
@@ -538,7 +590,7 @@ window.LISTENING_DATA = [
         "passage": "Germ myths\n\nGeneral information\n(1) [[1]] are bacteria and viruses that can cause diseases.\nMost germs are (2) [[2]] to us!\n\nMoney\n(3) [[3]] and (4) [[4]] pick up bacteria and viruses as they circulate.\n\nRecirculated air\nAir filters on planes remove roughly (5) [[5]]% of bacteria and viruses.\nPlane air is refreshed (6) [[6]] times an hour; office air is refreshed (7) [[7]] times an hour.\n\nKitchens\nCleaning with sponges and cloths may (8) [[8]] germs.\nAny food dropped on the floor is (9) [[9]] to eat.",
         "answers": [
           "germs",
-          "harmless",
+          "not harmful",
           "banknotes",
           "coins",
           "99.9",
@@ -546,6 +598,79 @@ window.LISTENING_DATA = [
           "12",
           "spread",
           "unsafe"
+        ],
+        "accepted": {
+          "1": [
+            "harmless"
+          ],
+          "5": [
+            "twenty"
+          ],
+          "6": [
+            "twelve"
+          ]
+        }
+      },
+      {
+        "type": "choice",
+        "title": "Academic Listening 1（老师 PDF 选择题） · Germ myths",
+        "storageIndex": 4,
+        "questions": [
+          {
+            "number": 1,
+            "prompt": "What is the main focus of the podcast?",
+            "options": {
+              "A": "There are germs everywhere.",
+              "B": "There are ideas about germs that aren’t correct.",
+              "C": "There are good and bad germs.",
+              "D": "There are ideas about germs that are well-known by the public."
+            },
+            "correct": "B"
+          },
+          {
+            "number": 2,
+            "prompt": "Why does Dr. Mitchell mention ‘good bacteria’?",
+            "options": {
+              "A": "To illustrate bacteria are inevitable.",
+              "B": "To prove that bacteria are not dangerous.",
+              "C": "To indicate bacteria are on all food.",
+              "D": "To show some bacteria aren’t harmful."
+            },
+            "correct": "D"
+          },
+          {
+            "number": 3,
+            "prompt": "According to the podcast, what is the myth about airplanes?",
+            "options": {
+              "A": "People get sick because other passengers are ill.",
+              "B": "People get sick because the air is cool.",
+              "C": "People get sick because the air recirculates.",
+              "D": "People get sick because there is not enough air."
+            },
+            "correct": "C"
+          },
+          {
+            "number": 4,
+            "prompt": "What does Dr. Mitchell believe about the ‘five-second rule’?",
+            "options": {
+              "A": "It is a myth.",
+              "B": "It is reasonable.",
+              "C": "It is true.",
+              "D": "It is funny."
+            },
+            "correct": "A"
+          },
+          {
+            "number": 5,
+            "prompt": "Which of the following is NOT discussed in the podcast?",
+            "options": {
+              "A": "Germs on money.",
+              "B": "Germs on airplanes.",
+              "C": "Germs on keyboards.",
+              "D": "Germs on kitchen floors."
+            },
+            "correct": "C"
+          }
         ]
       },
       {
@@ -596,7 +721,8 @@ window.LISTENING_DATA = [
             },
             "correct": "B"
           }
-        ]
+        ],
+        "storageIndex": 2
       },
       {
         "type": "tf",
@@ -632,7 +758,8 @@ window.LISTENING_DATA = [
             "statement": "Cupping is used to treat back and joint pain.",
             "correct": "False"
           }
-        ]
+        ],
+        "storageIndex": 3
       }
     ]
   },
@@ -643,7 +770,7 @@ window.LISTENING_DATA = [
       {
         "type": "fill",
         "title": "Warming Up · Fill in the blanks",
-        "passage": "1\n\nThink green – the three Rs\nAs the saying goes, “Lucid waters and lush mountains are\n(1) [[1]] assets.” ( 绿 水青 山 就是 金 山银 山 。 ) Maintaining a green\nenvironment is essential to every person on the planet. The first step is to go green,\nbut how? The three Rs principles can give you a clue.\n\nWhat are the three Rs? They stand for \n\nReduce, \n\nReuse, and \n\nRecycle. The three Rs\nare a waste management process to cut down on our daily carbon footprints. They\nwork together to reduce waste and (2) [[2]] energy and natural\nresources. Now let’s see what we can do with the three Rs on a daily basis.\n\nThe most effective way is to reduce waste. This can be done by following a few\n(3) [[3]] :\nReduce\n\n Find ways to save energy and resources, such as by using\n(4) [[4]] light bulbs, closing the tap while\nbrushing your teeth, and taking a shower rather than filling up the\nbathtub.\n\n Avoid (5) [[5]] packaging, especially those with\nseveral materials like foil, paper, and plastics. These materials are\ndifficult to recycle, plus you have to pay for them.\n\n Buy (6) [[6]] goods. Items that are well-built or that have\na long shelf life will last longer. They will save you money\n(7) [[7]] while also saving landfill space.\n\nIf you are thinking of throwing away a used item, stop and consider how it can\nbe reused.\nReuse\n\n Bring your own shopping bags when you go shopping. Do not take\nany plastic bags from the store unless you really need one.\n\n Keep glass jars and use them to store things. Use old newspapers to\n(8) [[8]] things.\n\n (9) [[9]] unwanted items like old clothes, toys,\nbooks, (10) [[10]] and furniture to charities or to\nothers who can use them.\n\n2\n\nAfter implementing (11) [[11]] , we begin to learn more\nabout what is and isn’t recyclable, right? Here is what to consider when you recycle:\nRecycle\n\n Check the collection points and drop-off locations to see what are\naccepted, and begin collecting them. Recyclable items are:\n(12) [[12]] , paper, glass, cardboard, plastics, and\nelectronic devices.\n\n Avoid packaging that can’t be recycled. Make sure that recyclable\ncans and bottles are (13) [[13]] and\n(14) [[14]] clean before being placed in the garbage can.\n\n Buy (15) [[15]] products or products that are made\nof recycled materials.\n\nThese are a few suggestions. For sure, you can think of other ways to reduce,\nreuse and recycle. Practicing the three Rs of waste management will protect the\nenvironment and allow us to (16) [[16]] the numerous benefits of going\ngreen.\n\nAcademic listening 1 (自命题)\n\nListening 1 Summary: Kindness as a Survival Skill\n\n1. A Woman’s Act of\nKindness\n一位女士的善举\n\nA woman in South Carolina went into a small café and paid\n$100 for a cup of coffee. She told the café to use the extra\nmoney for customers who needed it.\n\n2. Kindness in a\nDifficult Economic\nSituation\n困难经济时期的互助\n\nAs word of the woman’s [[17]] spread,\nmore customers began to leave extra money. During a bad\neconomy, people realized they needed to help each other\nthrough difficult times.\n\n3. Kindness and\nReciprocity\n善良与互惠\n\nPeople are kind to each other to ensure survival. Helping\none another is in everyone’s best [[18]] .\n\nKindness helps people connect and create a sense of\ncommunity. People encourage reciprocity because it helps\neveryone survive.\n\n4. Two Types of\nReciprocity\n\nThere are two types of reciprocity. Direct reciprocity\ninvolves two people agreeing to a specific",
+        "passage": "1\n\nThink green – the three Rs\nAs the saying goes, “Lucid waters and lush mountains are\n(1) [[1]] assets.” ( 绿水青山就是金山银山。 ) Maintaining a green\nenvironment is essential to every person on the planet. The first step is to go green,\nbut how? The three Rs principles can give you a clue.\n\nWhat are the three Rs? They stand for Reduce, Reuse, and Recycle. The three Rs\nare a waste management process to cut down on our daily carbon footprints. They\nwork together to reduce waste and (2) [[2]] energy and natural\nresources. Now let’s see what we can do with the three Rs on a daily basis.\n\nThe most effective way is to reduce waste. This can be done by following a few\n(3) [[3]] :\nReduce\n\n• Find ways to save energy and resources, such as by using\n(4) [[4]] light bulbs, closing the tap while\nbrushing your teeth, and taking a shower rather than filling up the\nbathtub.\n\n• Avoid (5) [[5]] packaging, especially those with\nseveral materials like foil, paper, and plastics. These materials are\ndifficult to recycle, plus you have to pay for them.\n\n• Buy (6) [[6]] goods. Items that are well-built or that have\na long shelf life will last longer. They will save you money\n(7) [[7]] while also saving landfill space.\n\nIf you are thinking of throwing away a used item, stop and consider how it can\nbe reused.\nReuse\n\n• Bring your own shopping bags when you go shopping. Do not take\nany plastic bags from the store unless you really need one.\n\n• Keep glass jars and use them to store things. Use old newspapers to\n(8) [[8]] things.\n\n• (9) [[9]] unwanted items like old clothes, toys,\nbooks, (10) [[10]] and furniture to charities or to\nothers who can use them.\n\nAfter implementing (11) [[11]] , we begin to learn more\nabout what is and isn’t recyclable, right? Here is what to consider when you recycle:\nRecycle\n\n• Check the collection points and drop-off locations to see what are\naccepted, and begin collecting them. Recyclable items are:\n(12) [[12]] , paper, glass, cardboard, plastics, and\nelectronic devices.\n\n• Avoid packaging that can’t be recycled. Make sure that recyclable\ncans and bottles are (13) [[13]] and\n(14) [[14]] clean before being placed in the garbage can.\n\n• Buy (15) [[15]] products or products that are made\nof recycled materials.\n\nThese are a few suggestions. For sure, you can think of other ways to reduce,\nreuse and recycle. Practicing the three Rs of waste management will protect the\nenvironment and allow us to (16) [[16]] the numerous benefits of going\ngreen.",
         "answers": [
           "invaluable",
           "conserve",
@@ -660,9 +787,7 @@ window.LISTENING_DATA = [
           "rinsed out",
           "wiped",
           "eco-friendly",
-          "reap",
-          "generosity",
-          "interest"
+          "reap"
         ]
       },
       {
@@ -714,6 +839,17 @@ window.LISTENING_DATA = [
             "correct": "B"
           }
         ]
+      },
+      {
+        "type": "fill",
+        "title": "Academic Listening 1（摘要填空） · Kindness as a Survival Skill",
+        "passage": "1. A Woman’s Act of Kindness\n一位女士的善举\n\nA woman in South Carolina went into a small café and paid\n$100 for a cup of coffee. She told the café to use the extra\nmoney for customers who needed it.\n\n2. Kindness in a Difficult Economic Situation\n困难经济时期的互助\n\nAs word of the woman’s (1) [[1]] spread,\nmore customers began to leave extra money. During a bad\neconomy, people realized they needed to help each other\nthrough difficult times.\n\n3. Kindness and Reciprocity\n善良与互惠\n\nPeople are kind to each other to ensure survival. Helping\none another is in everyone’s best (2) [[2]].\n\nKindness helps people connect and create a sense of\ncommunity. People encourage reciprocity because it helps\neveryone survive.",
+        "answers": [
+          "generosity",
+          "interest"
+        ],
+        "storageIndex": 4,
+        "legacyAnswerOffset": 16
       },
       {
         "type": "choice",
@@ -774,7 +910,8 @@ window.LISTENING_DATA = [
             },
             "correct": "C"
           }
-        ]
+        ],
+        "storageIndex": 2
       },
       {
         "type": "tf",
@@ -805,7 +942,8 @@ window.LISTENING_DATA = [
             "statement": "The ‘targeted poverty alleviation’ strategy will no longer be implemented after China achieved its poverty alleviation goal in 2020.",
             "correct": "False"
           }
-        ]
+        ],
+        "storageIndex": 3
       }
     ]
   },
@@ -816,7 +954,7 @@ window.LISTENING_DATA = [
       {
         "type": "fill",
         "title": "Warming Up · Fill in the blanks",
-        "passage": "With [[1]] in Internet technology, cybercrime is [[2]]. Experts say that modern\ncriminals can steal more with a [[3]] than they can with a gun. Internet technology has not\nonly given traditional crimes such as fraud a new form, but also brought cybercrimes like\nhacking. Let’s look at these cybercrimes together.\n\nFraud is a crime that [[4]] victims out of money or property. Internet fraud is similar. Criminals\nuse the Internet to cheat others to get money or property.\n\nBesides fraud, there’s ransomware. Holding someone or something for ransom means refusing\nto release it until money is paid. Ransomware works in the same way. Criminals will use\nransomware to [[5]] to publish the victim’s data, or to [[6]] their access to their own data,\nuntil a huge ransom is paid.\n\nTo hack means to cut or chop. In cyberworld, hacking involves [[7]] breaking into a computer\nsystem or network. Usually hackers do it either to make a [[8]], or to [[9]] secret or important\ninformation to use or sell.\n\nPhishing comes from the analogy to “fishing.” Phishing is the crime of tricking people into giving\n[[10]] information. By faking official websites or by sending emails and text messages,\ncriminals try to get usernames, passwords and [[11]] information.\n\nThough cybercrime has a short history, it is now a major [[12]] threat. Cybercrime prevention\nneeds our [[13]] effort and every Internet user’s awareness of risks.",
+        "passage": "Cybercrime\nWith [[1]] in Internet technology, cybercrime is [[2]]. Experts say that modern\ncriminals can steal more with a [[3]] than they can with a gun. Internet technology has not\nonly given traditional crimes such as fraud a new form, but also brought cybercrimes like\nhacking. Let’s look at these cybercrimes together.\n\nFraud is a crime that [[4]] victims out of money or property. Internet fraud is similar. Criminals\nuse the Internet to cheat others to get money or property.\n\nBesides fraud, there’s ransomware. Holding someone or something for ransom means refusing\nto release it until money is paid. Ransomware works in the same way. Criminals will use\nransomware to [[5]] to publish the victim’s data, or to [[6]] their access to their own data,\nuntil a huge ransom is paid.\n\nTo hack means to cut or chop. In cyberworld, hacking involves [[7]] breaking into a computer\nsystem or network. Usually hackers do it either to make a [[8]], or to [[9]] secret or important\ninformation to use or sell.\n\nPhishing comes from the analogy to “fishing.” Phishing is the crime of tricking people into giving\n[[10]] information. By faking official websites or by sending emails and text messages,\ncriminals try to get usernames, passwords and [[11]] information.\n\nThough cybercrime has a short history, it is now a major [[12]] threat. Cybercrime prevention\nneeds our [[13]] effort and every Internet user’s awareness of risks.",
         "answers": [
           "advancements",
           "rising",
@@ -984,7 +1122,7 @@ window.LISTENING_DATA = [
       {
         "type": "fill",
         "title": "Warming Up · Fill in the blanks",
-        "passage": "Transportation is [[1]] to modern life. As you try to [[2]] what the future of\ntransportation will be like, be sure to consider these three new ways of transportation.\n\nThe first type of new transportation I would like to introduce is the [[3]]. From film-making to\nemergency response to delivering packages, drones can be used in a [[4]] of fields. In\ntransportation alone, the [[5]] of drones is estimated to reach $13 billion during\nthis decade alone. Chinese companies are [[6]] this industry, having captured 70 percent of\nthe global market.\n\nNext, I’ll talk about a big change in the ways we [[7]]. Artificial intelligence is [[8]] to\nmake driving a thing of the past, because major manufacturers are planning to put AI behind the\nwheel. When perfected, [[9]] vehicle technology should lead to safer road conditions, and\nenhance [[10]]. Soon, everyone can sleep or read as they ride!\n\nThe last type is called the “Hyperloop.” It was first put forward by science fiction writers! A\nHyperloop is a sealed [[11]] inside a [[12]], propelled by magnetic [[13]]. It will\ntake you in less than two hours from Beijing to Guangzhou. That’s because the “Hyperloop” will\nspeed at more than [[14]].\n\nWhat is your vision of the future transportation? Let’s stay curious and brave to bring more\nwonderful [[15]] into reality.",
+        "passage": "The future of transportation\nTransportation is [[1]] to modern life. As you try to [[2]] what the future of\ntransportation will be like, be sure to consider these three new ways of transportation.\n\nThe first type of new transportation I would like to introduce is the [[3]]. From film-making to\nemergency response to delivering packages, drones can be used in a [[4]] of fields. In\ntransportation alone, the [[5]] of drones is estimated to reach $13 billion during\nthis decade alone. Chinese companies are [[6]] this industry, having captured 70 percent of\nthe global market.\n\nNext, I’ll talk about a big change in the ways we [[7]]. Artificial intelligence is [[8]] to\nmake driving a thing of the past, because major manufacturers are planning to put AI behind the\nwheel. When perfected, [[9]] vehicle technology should lead to safer road conditions, and\nenhance [[10]]. Soon, everyone can sleep or read as they ride!\n\nThe last type is called the “Hyperloop.” It was first put forward by science fiction writers! A\nHyperloop is a sealed [[11]] inside a [[12]], propelled by magnetic [[13]]. It will\ntake you in less than two hours from Beijing to Guangzhou. That’s because the “Hyperloop” will\nspeed at more than [[14]].\n\nWhat is your vision of the future transportation? Let’s stay curious and brave to bring more\nwonderful [[15]] into reality.",
         "answers": [
           "essential",
           "imagine",
